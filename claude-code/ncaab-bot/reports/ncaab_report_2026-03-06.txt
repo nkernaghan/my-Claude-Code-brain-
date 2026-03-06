@@ -1,0 +1,2666 @@
+========================================================================
+  NCAAB PREGAME RESEARCH REPORT — 2026-03-06
+  37 game(s) analyzed
+========================================================================
+
+GAME RANKINGS (by confidence + value)
+------------------------------------------------------------------------
+#   Matchup                                 Spread  Total   Model  Conf Lean
+------------------------------------------------------------------------
+1   Gardner-Webb Runni @ High Point Panthe     N/A    N/A   +16.3   65  Model favors Gardner-Webb Runnin' Bulldogs by…
+2   Bellarmine Knights @ Central Arkansas      N/A    N/A    +4.5   65  Model favors Bellarmine Knights by 4.5
+3   Drake Bulldogs @ Belmont Bruins            N/A    N/A    +7.8   65  Model favors Drake Bulldogs by 7.8
+4   Northeastern Huski @ North Carolina A&     N/A    N/A    +1.2   65  Model favors Northeastern Huskies by 1.2
+5   Charleston Souther @ Winthrop Eagles       N/A    N/A    +4.4   65  Model favors Charleston Southern Buccaneers b…
+6   Florida Gulf Coast @ Lipscomb Bisons       N/A    N/A    +2.7   65  Model favors Florida Gulf Coast Eagles by 2.7
+7   UIC Flames @ Murray State Racer            N/A    N/A    -1.9   65  Model favors Murray State Racers by 1.9
+8   The Citadel Bulldo @ Chattanooga Mocs      N/A    N/A    +3.6   65  Model favors The Citadel Bulldogs by 3.6
+9   Southern Miss Gold @ Texas State Bobca     N/A    N/A    -2.1   65  Model favors Texas State Bobcats by 2.1
+10  Sacred Heart Pione @ Merrimack Warrior     N/A    N/A    +1.7   65  Model favors Sacred Heart Pioneers by 1.7
+11  Longwood Lancers @ UNC Asheville Bull      N/A    N/A    -1.2   65  Model favors UNC Asheville Bulldogs by 1.2
+12  Northern Illinois  @ Akron Zips            N/A    N/A   +12.7   65  Model favors Northern Illinois Huskies by 12.…
+13  Bowling Green Falc @ Eastern Michigan      N/A    N/A    -7.1   65  Model favors Eastern Michigan Eagles by 7.1
+14  Valparaiso Beacons @ Bradley Braves        N/A    N/A    +1.8   65  Model favors Valparaiso Beacons by 1.8
+15  VCU Rams @ Dayton Flyers                   N/A    N/A    -6.0   65  Model favors Dayton Flyers by 6.0
+16  Pennsylvania Quake @ Brown Bears           N/A    N/A    -8.4   65  Model favors Brown Bears by 8.4
+17  Western Michigan B @ Kent State Golden     N/A    N/A    +1.4   65  Model favors Western Michigan Broncos by 1.4
+18  Central Michigan C @ Ball State Cardin     N/A    N/A    -5.0   65  Model favors Ball State Cardinals by 5.0
+19  Columbia Lions @ Harvard Crimson           N/A    N/A    -5.5   65  Model favors Harvard Crimson by 5.5
+20  UCF Knights @ West Virginia Moun           N/A    N/A    -6.4   65  Model favors West Virginia Mountaineers by 6.…
+21  Georgia Southern E @ South Alabama Jag     N/A    N/A    +3.8   65  Model favors Georgia Southern Eagles by 3.8
+22  Fairfield Stags @ Saint Peter's Peac       N/A    N/A    -0.6   65  Pick'em — model sees a near-even game
+23  Presbyterian Blue  @ Radford Highlande     N/A    N/A    +0.2   65  Pick'em — model sees a near-even game
+24  St. John's Red Sto @ Seton Hall Pirate     N/A    N/A    -9.6   65  Model favors Seton Hall Pirates by 9.6
+25  Miami (OH) RedHawk @ Ohio Bobcats          N/A    N/A    +0.3   65  Pick'em — model sees a near-even game
+26  Portland Pilots @ Washington State C       N/A    N/A    +3.4   65  Model favors Portland Pilots by 3.4
+27  Northern Iowa Pant @ Illinois State Re     N/A    N/A    -0.4   65  Pick'em — model sees a near-even game
+28  UNLV Rebels @ San Diego State Az           N/A    N/A    +1.0   65  Pick'em — model sees a near-even game
+29  Southeast Missouri @ Morehead State Ea     N/A    N/A    -0.5   65  Pick'em — model sees a near-even game
+30  San Diego Toreros @ Seattle U Redhawks     N/A    N/A    +7.4   65  Model favors San Diego Toreros by 7.4
+31  Stetson Hatters @ Austin Peay Govern       N/A    N/A    -0.1   35  No lean — insufficient data
+32  Omaha Mavericks @ South Dakota Coyot       N/A    N/A    +0.2   35  No lean — insufficient data
+33  Buffalo Bulls @ Toledo Rockets             N/A    N/A    -2.7   35  No lean — insufficient data
+34  VMI Keydets @ UNC Greensboro Spa           N/A    N/A    +2.4   35  No lean — insufficient data
+35  West Georgia Wolve @ Queens University     N/A    N/A    +1.6   35  No lean — insufficient data
+36  UT Martin Skyhawks @ Tennessee State T     N/A    N/A    -0.1   35  No lean — insufficient data
+37  Denver Pioneers @ North Dakota Fight       N/A    N/A    -0.9   35  No lean — insufficient data
+
+  * = value flag (model differs from market by 2+ pts)
+
+========================================================================
+  GARDNER-WEBB RUNNIN' BULLDOGS @ HIGH POINT PANTHERS [NEUTRAL]
+  2026-03-06  |  Freedom Hall (TN)
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : High Point Panthers N/A / Gardner-Webb Runnin' Bulldogs N/A
+  Model spread  : Home +16.3
+  Model total   : 150.3
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  High Point Panthers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Gardner-Webb Runnin' Bulldogs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  High Point Panthers: 10-0 over last 10 games
+    Avg score: 86-72  (margin: +14.3)
+    Home: 5-0  Away: 5-0  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 10  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Presbyterian 79-73 | W(H) vs Winthrop Eag 89-87 | W(H) vs UNC Ashevill 74-48 | W(A) vs Gardner-Webb 112-87 | W(A) vs South Caroli 95-70
+
+  Gardner-Webb Runnin' Bulldogs: 1-9 over last 10 games
+    Avg score: 68-81  (margin: -12.4)
+    Home: 0-4  Away: 0-5  Neutral: 1-0
+    Trend: Improving  |  Quality wins (vs ranked): 1  |  Pct vs ranked: 100%
+    Last 5: W(N) vs South Caroli 65-64 | L(A) vs South Caroli 61-71 | L(H) vs UNC Ashevill 71-77 | L(A) vs Radford High 70-82 | L(A) vs Charleston S 66-75
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (7 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          High Point P                        Gardner-Webb
+----------------------------------------------------------------------------------------------------
+South Carolina Upstate Spartans  2026-02-13  W(A)     95-70   +25  ||  2026-03-05  W(N)     65-64    +1
+Charleston Southern Buccaneers  2026-02-05  W(H)     80-55   +25  ||  2026-02-17  L(A)     66-75    -9
+UNC Asheville Bulldogs     2026-02-20  W(H)     74-48   +26  ||  2026-02-27  L(H)     71-77    -6
+Radford Highlanders        2026-02-08  W(H)     86-77    +9  ||  2026-02-20  L(A)     70-82   -12
+Longwood Lancers           2026-01-31  W(A)     71-59   +12  ||  2026-02-05  L(H)     66-86   -20
+Winthrop Eagles            2026-02-21  W(H)     89-87    +2  ||  2026-02-13  L(H)    85-103   -18
+Presbyterian Blue Hose     2026-02-27  W(A)     79-73    +6  ||  2026-02-07  L(A)     62-68    -6
+----------------------------------------------------------------------------------------------------
+Avg margin — High Point Panthers: +15.0  |  Gardner-Webb Runnin' Bulldogs: -10.0
+Edge: High Point Panthers outperformed Gardner-Webb Runnin' Bulldogs vs shared opponents by +25.0 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: High Point (SRS gap: 29.6 pts)
+  • Offensive efficiency edge: High Point (ORtg gap: 29.2 pts/100)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: High Point adj_o=125.5 adj_d=N/A | Gardner-Webb adj_o=96.3 adj_d=N/A → raw margin=+14.8
+  Neutral site: no home court adjustment
+  Trend adjustment (Gardner-Webb Runnin' Bulldogs): improving → +1.5 pts
+  Shared-opponent adjustment: High Point Panthers avg +15.0 vs Gardner-Webb Runnin' Bulldogs avg -10.0 → +3.0 pts
+  Projected total: 150.3
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for High Point Panthers — verify manually
+  [!] Injury data unreliable for Gardner-Webb Runnin' Bulldogs — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Gardner-Webb Runnin' Bulldogs by 16.3
+
+SUMMARY
+----------------------------------------
+  High Point Panthers is 10-0 and stable over the last 10 games; Gardner-Webb Runnin' Bulldogs is 1-9 and improving.
+  Across 7 common opponents, the model found an edge of High Point Panthers outperformed Gardner-Webb Runnin' Bulldogs vs shared opponents by +25.0 pts avg.
+  Lean: Model favors Gardner-Webb Runnin' Bulldogs by 16.3 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  BELLARMINE KNIGHTS @ CENTRAL ARKANSAS BEARS [NEUTRAL]
+  2026-03-06  |  VyStar Veterans Memorial Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Central Arkansas Bears N/A / Bellarmine Knights N/A
+  Model spread  : Home +4.5
+  Model total   : 151.0
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Central Arkansas Bears [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Bellarmine Knights [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Central Arkansas Bears: 9-1 over last 10 games
+    Avg score: 83-74  (margin: +8.8)
+    Home: 5-0  Away: 4-1  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 9  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Queens Unive 84-79 | W(A) vs Austin Peay  93-88 | L(A) vs Florida Gulf 71-75 | W(A) vs Stetson Hatt 88-76 | W(H) vs West Georgia 79-62
+
+  Bellarmine Knights: 5-5 over last 10 games
+    Avg score: 82-80  (margin: +1.8)
+    Home: 4-2  Away: 0-3  Neutral: 1-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Jacksonville 82-79 | W(H) vs Austin Peay  111-97 | L(A) vs North Alabam 68-73 | L(H) vs Eastern Kent 92-95 | L(H) vs Lipscomb Bis 72-75
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Central Arka                        Bellarmine K
+----------------------------------------------------------------------------------------------------
+North Alabama Lions        2026-02-10  W(A)     72-65    +7  ||  2026-02-26  L(A)     68-73    -5
+Florida Gulf Coast Eagles  2026-02-21  L(A)     71-75    -4  ||  2026-02-07  W(H)     81-65   +16
+Stetson Hatters            2026-02-20  W(A)     88-76   +12  ||  2026-02-06  W(H)     92-71   +21
+Queens University Royals   2026-02-28  W(H)     84-79    +5  ||  2026-01-31  W(H)     78-75    +3
+West Georgia Wolves        2026-02-14  W(H)     79-62   +17  ||  2026-01-29  W(H)     77-74    +3
+Austin Peay Governors      2026-02-26  W(A)     93-88    +5  ||  2026-02-28  W(H)    111-97   +14
+Jacksonville Dolphins      2026-01-16  W(H)     62-60    +2  ||  2026-03-04  W(N)     82-79    +3
+North Florida Ospreys      2026-01-17  W(H)     98-69   +29  ||  2026-01-24  L(A)   114-117    -3
+Eastern Kentucky Colonels  2026-01-31  W(H)     90-81    +9  ||  2026-02-22  L(H)     92-95    -3
+Lipscomb Bisons            2026-02-07  W(A)     86-78    +8  ||  2026-02-19  L(H)     72-75    -3
+----------------------------------------------------------------------------------------------------
+Avg margin — Central Arkansas Bears: +9.0  |  Bellarmine Knights: +4.6
+Edge: Central Arkansas Bears outperformed Bellarmine Knights vs shared opponents by +4.4 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Central Arkansas (SRS gap: 7.3 pts)
+  • Offensive efficiency edge: Bellarmine (ORtg gap: 6.3 pts/100)
+  • Pace mismatch: Central Arkansas wants to run, Bellarmine prefers slower pace (gap: 3.4 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Central Arkansas adj_o=113.4 adj_d=N/A | Bellarmine adj_o=119.7 adj_d=N/A → raw margin=+3.6
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: Central Arkansas Bears avg +9.0 vs Bellarmine Knights avg +4.6 → +0.9 pts
+  Projected total: 151.0
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Central Arkansas Bears — verify manually
+  [!] Injury data unreliable for Bellarmine Knights — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Bellarmine Knights by 4.5
+
+SUMMARY
+----------------------------------------
+  Central Arkansas Bears is 9-1 and stable over the last 10 games; Bellarmine Knights is 5-5 and inconsistent.
+  Across 10 common opponents, the model found an edge of Central Arkansas Bears outperformed Bellarmine Knights vs shared opponents by +4.4 pts avg.
+  Lean: Model favors Bellarmine Knights by 4.5 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  DRAKE BULLDOGS @ BELMONT BRUINS [NEUTRAL]
+  2026-03-06  |  Enterprise Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Belmont Bruins N/A / Drake Bulldogs N/A
+  Model spread  : Belmont Bruins +7.8
+  Model total   : 149.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Belmont Bruins [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Drake Bulldogs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Belmont Bruins: 8-2 over last 10 games
+    Avg score: 87-78  (margin: +9.2)
+    Home: 5-0  Away: 3-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 8  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Illinois Sta 74-81 | W(H) vs Evansville P 98-64 | W(H) vs Indiana Stat 87-70 | W(A) vs Murray State 87-70 | W(H) vs Northern Iow 91-86
+
+  Drake Bulldogs: 1-9 over last 10 games
+    Avg score: 70-80  (margin: -10.2)
+    Home: 0-5  Away: 0-4  Neutral: 1-0
+    Trend: Stable  |  Quality wins (vs ranked): 1  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Southern Ill 67-63 | L(H) vs Northern Iow 53-75 | L(A) vs Valparaiso B 71-74 | L(H) vs Southern Ill 61-66 | L(A) vs Northern Iow 62-86
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Belmont Brui                        Drake Bulldo
+----------------------------------------------------------------------------------------------------
+UIC Flames                 2026-02-07  W(A)     68-62    +6  ||  2026-02-13  L(H)     70-80   -10
+Evansville Purple Aces     2026-02-26  W(H)     98-64   +34  ||  2026-01-29  W(H)     82-78    +4
+Murray State Racers        2026-02-15  W(A)     87-70   +17  ||  2026-01-22  W(H)    101-90   +11
+Charleston Cougars         2025-11-30  W(A)     96-73   +23  ||  2025-11-18  W(A)     71-62    +9
+Illinois State Redbirds    2026-03-01  L(A)     74-81    -7  ||  2026-02-07  L(A)     76-86   -10
+Northern Iowa Panthers     2026-02-13  W(H)     91-86    +5  ||  2026-03-01  L(H)     53-75   -22
+Indiana State Sycamores    2026-02-22  W(H)     87-70   +17  ||  2026-01-24  W(A)     76-62   +14
+Bradley Braves             2026-02-10  L(A)     84-95   -11  ||  2026-01-31  L(H)     73-87   -14
+Southern Illinois Salukis  2026-01-18  W(A)     73-68    +5  ||  2026-03-05  W(N)     67-63    +4
+Valparaiso Beacons         2026-01-29  W(A)     78-77    +1  ||  2026-02-26  L(A)     71-74    -3
+----------------------------------------------------------------------------------------------------
+Avg margin — Belmont Bruins: +9.0  |  Drake Bulldogs: -1.7
+Edge: Belmont Bruins outperformed Drake Bulldogs vs shared opponents by +10.7 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Belmont (SRS gap: 11.3 pts)
+  • Offensive efficiency edge: Belmont (ORtg gap: 9.6 pts/100)
+  • Drake is three-heavy (46% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Belmont adj_o=118.9 adj_d=N/A | Drake adj_o=109.3 adj_d=N/A → raw margin=+5.7
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: Belmont Bruins avg +9.0 vs Drake Bulldogs avg -1.7 → +2.1 pts
+  Projected total: 149.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Belmont Bruins — verify manually
+  [!] Injury data unreliable for Drake Bulldogs — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Drake Bulldogs by 7.8
+
+SUMMARY
+----------------------------------------
+  Belmont Bruins is 8-2 and inconsistent over the last 10 games; Drake Bulldogs is 1-9 and stable.
+  Across 10 common opponents, the model found an edge of Belmont Bruins outperformed Drake Bulldogs vs shared opponents by +10.7 pts avg.
+  Lean: Model favors Drake Bulldogs by 7.8 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  NORTHEASTERN HUSKIES @ NORTH CAROLINA A&T AGGIES [NEUTRAL]
+  2026-03-06  |  CareFirst Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : North Carolina A&T Aggies N/A / Northeastern Huskies N/A
+  Model spread  : Home +1.2
+  Model total   : 141.4
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  North Carolina A&T Aggies [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Northeastern Huskies [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  North Carolina A&T Aggies: 2-8 over last 10 games
+    Avg score: 73-80  (margin: -6.3)
+    Home: 0-3  Away: 1-5  Neutral: 1-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 2  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Campbell Fig 72-90 | L(H) vs William & Ma 88-91 | L(A) vs UNC Wilmingt 65-88 | W(A) vs Elon Phoenix 102-82 | L(H) vs Charleston C 61-74
+
+  Northeastern Huskies: 0-10 over last 10 games
+    Avg score: 70-82  (margin: -11.5)
+    Home: 0-5  Away: 0-5  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 0  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Monmouth Haw 83-89 | L(A) vs Hampton Pira 65-76 | L(A) vs William & Ma 77-84 | L(H) vs Hofstra Prid 68-82 | L(H) vs Drexel Drago 61-70
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (12 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          North Caroli                        Northeastern
+----------------------------------------------------------------------------------------------------
+Stony Brook Seawolves      2026-01-03  L(A)     80-81    -1  ||  2026-02-07  L(A)     55-69   -14
+William & Mary Tribe       2026-02-28  L(H)     88-91    -3  ||  2026-02-27  L(A)     77-84    -7
+Drexel Dragons             2026-01-31  L(A)     60-61    -1  ||  2026-02-20  L(H)     61-70    -9
+UNC Wilmington Seahawks    2026-02-27  L(A)     65-88   -23  ||  2026-01-09  L(H)     78-87    -9
+Elon Phoenix               2026-02-22  W(A)    102-82   +20  ||  2026-01-16  W(H)     85-78    +7
+Campbell Fighting Camels   2026-03-04  L(A)     72-90   -18  ||  2026-01-03  L(A)     82-97   -15
+Charleston Cougars         2026-02-20  L(H)     61-74   -13  ||  2026-01-31  L(H)     84-89    -5
+Towson Tigers              2026-01-24  W(H)     80-73    +7  ||  2026-01-10  L(H)     78-87    -9
+Monmouth Hawks             2026-01-30  L(A)     81-83    -2  ||  2026-03-04  L(H)     83-89    -6
+Hofstra Pride              2026-01-23  W(H)     79-78    +1  ||  2026-02-21  L(H)     68-82   -14
+North Carolina A&T Aggies  2025-12-06  W(A)     69-54   +15  ||  2025-12-31  W(A)     85-74   +11
+Hampton Pirates            2026-02-14  W(N)     71-70    +1  ||  2026-02-28  L(A)     65-76   -11
+----------------------------------------------------------------------------------------------------
+Avg margin — North Carolina A&T Aggies: -1.4  |  Northeastern Huskies: -6.8
+Edge: North Carolina A&T Aggies outperformed Northeastern Huskies vs shared opponents by +5.4 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: North Carolina A&T adj_o=107.6 adj_d=N/A | Northeastern adj_o=106.4 adj_d=N/A → raw margin=+0.2
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: North Carolina A&T Aggies avg -1.4 vs Northeastern Huskies avg -6.8 → +1.1 pts
+  Projected total: 141.4
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for North Carolina A&T Aggies — verify manually
+  [!] Injury data unreliable for Northeastern Huskies — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Northeastern Huskies by 1.2
+
+SUMMARY
+----------------------------------------
+  North Carolina A&T Aggies is 2-8 and inconsistent over the last 10 games; Northeastern Huskies is 0-10 and stable.
+  Across 12 common opponents, the model found an edge of North Carolina A&T Aggies outperformed Northeastern Huskies vs shared opponents by +5.4 pts avg.
+  Lean: Model favors Northeastern Huskies by 1.2 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  CHARLESTON SOUTHERN BUCCANEERS @ WINTHROP EAGLES [NEUTRAL]
+  2026-03-06  |  Freedom Hall (TN)
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Winthrop Eagles N/A / Charleston Southern Buccaneers N/A
+  Model spread  : Home +4.4
+  Model total   : 157.1
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Winthrop Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Charleston Southern Buccaneers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Winthrop Eagles: 8-2 over last 10 games
+    Avg score: 82-76  (margin: +5.3)
+    Home: 5-0  Away: 3-2  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 8  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Presbyterian 74-70 | L(A) vs Charleston S 84-86 | L(A) vs High Point P 87-89 | W(H) vs South Caroli 68-64 | W(A) vs Gardner-Webb 103-85
+
+  Charleston Southern Buccaneers: 4-6 over last 10 games
+    Avg score: 82-83  (margin: -1.8)
+    Home: 3-2  Away: 1-4  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(A) vs UNC Ashevill 92-75 | W(H) vs Winthrop Eag 86-84 | L(H) vs Longwood Lan 96-107 | W(H) vs Gardner-Webb 75-66 | L(A) vs Radford High 80-90
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Winthrop Eag                        Charleston S
+----------------------------------------------------------------------------------------------------
+South Carolina Upstate Spartans  2026-02-19  W(H)     68-64    +4  ||  2026-02-07  L(A)    94-100    -6
+UNC Asheville Bulldogs     2026-01-31  W(H)     84-71   +13  ||  2026-02-28  W(A)     92-75   +17
+Radford Highlanders        2026-02-05  W(A)     80-78    +2  ||  2026-02-14  L(A)     80-90   -10
+South Carolina State Bulldogs  2025-11-29  W(H)    101-79   +22  ||  2025-12-09  W(H)     84-44   +40
+Toccoa Falls Eagles        2025-12-09  W(H)    111-62   +49  ||  2025-11-07  W(H)    106-71   +35
+High Point Panthers        2026-02-21  L(A)     87-89    -2  ||  2026-02-05  L(A)     55-80   -25
+Longwood Lancers           2026-02-07  W(H)     79-74    +5  ||  2026-02-21  L(H)    96-107   -11
+Gardner-Webb Runnin' Bulldogs  2026-02-13  W(A)    103-85   +18  ||  2026-02-17  W(H)     75-66    +9
+Presbyterian Blue Hose     2026-02-28  W(H)     74-70    +4  ||  2026-02-13  W(H)     84-67   +17
+----------------------------------------------------------------------------------------------------
+Avg margin — Winthrop Eagles: +12.8  |  Charleston Southern Buccaneers: +7.3
+Edge: Winthrop Eagles outperformed Charleston Southern Buccaneers vs shared opponents by +5.5 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Winthrop (SRS gap: 6.6 pts)
+  • Offensive efficiency edge: Winthrop (ORtg gap: 6.5 pts/100)
+  • Charleston Southern is three-heavy (52% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Winthrop adj_o=116.7 adj_d=N/A | Charleston Southern adj_o=110.2 adj_d=N/A → raw margin=+3.3
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: Winthrop Eagles avg +12.8 vs Charleston Southern Buccaneers avg +7.3 → +1.1 pts
+  Projected total: 157.1
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Winthrop Eagles — verify manually
+  [!] Injury data unreliable for Charleston Southern Buccaneers — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Charleston Southern Buccaneers by 4.4
+
+SUMMARY
+----------------------------------------
+  Winthrop Eagles is 8-2 and stable over the last 10 games; Charleston Southern Buccaneers is 4-6 and inconsistent.
+  Across 9 common opponents, the model found an edge of Winthrop Eagles outperformed Charleston Southern Buccaneers vs shared opponents by +5.5 pts avg.
+  Lean: Model favors Charleston Southern Buccaneers by 4.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  FLORIDA GULF COAST EAGLES @ LIPSCOMB BISONS [NEUTRAL]
+  2026-03-06  |  VyStar Veterans Memorial Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Lipscomb Bisons N/A / Florida Gulf Coast Eagles N/A
+  Model spread  : Home +2.7
+  Model total   : 149.3
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Lipscomb Bisons [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Florida Gulf Coast Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Lipscomb Bisons: 5-5 over last 10 games
+    Avg score: 78-77  (margin: +1.2)
+    Home: 2-1  Away: 3-4  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Eastern Kent 80-77 | L(A) vs West Georgia 78-84 | W(H) vs North Alabam 73-51 | W(A) vs Bellarmine K 75-72 | L(A) vs Queens Unive 81-87
+
+  Florida Gulf Coast Eagles: 6-4 over last 10 games
+    Avg score: 74-73  (margin: +0.8)
+    Home: 4-0  Away: 1-4  Neutral: 1-0
+    Trend: Stable  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(N) vs North Alabam 69-58 | L(A) vs Stetson Hatt 63-78 | L(A) vs North Florid 70-76 | W(H) vs Central Arka 75-71 | W(H) vs Jacksonville 86-84
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Lipscomb Bis                        Florida Gulf
+----------------------------------------------------------------------------------------------------
+North Alabama Lions        2026-02-21  W(H)     73-51   +22  ||  2026-03-04  W(N)     69-58   +11
+Bellarmine Knights         2026-02-19  W(A)     75-72    +3  ||  2026-02-07  L(A)     65-81   -16
+Stetson Hatters            2026-01-22  W(H)     79-74    +5  ||  2026-02-28  L(A)     63-78   -15
+Queens University Royals   2026-02-14  L(A)     81-87    -6  ||  2026-01-16  L(H)     74-85   -11
+West Georgia Wolves        2026-02-26  L(A)     78-84    -6  ||  2026-01-17  W(H)     90-72   +18
+Austin Peay Governors      2026-02-05  L(A)     76-87   -11  ||  2026-01-22  L(A)     62-83   -21
+Jacksonville Dolphins      2026-01-30  L(A)     65-70    -5  ||  2026-02-19  W(H)     86-84    +2
+North Florida Ospreys      2026-01-31  W(A)    100-94    +6  ||  2026-02-27  L(A)     70-76    -6
+Eastern Kentucky Colonels  2026-02-28  W(A)     80-77    +3  ||  2026-02-06  L(A)     74-76    -2
+Central Arkansas Bears     2026-02-07  L(H)     78-86    -8  ||  2026-02-21  W(H)     75-71    +4
+----------------------------------------------------------------------------------------------------
+Avg margin — Lipscomb Bisons: +0.3  |  Florida Gulf Coast Eagles: -3.6
+Edge: Lipscomb Bisons outperformed Florida Gulf Coast Eagles vs shared opponents by +3.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Lipscomb adj_o=112.7 adj_d=N/A | Florida Gulf Coast adj_o=110.8 adj_d=N/A → raw margin=+1.9
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: Lipscomb Bisons avg +0.3 vs Florida Gulf Coast Eagles avg -3.6 → +0.8 pts
+  Projected total: 149.3
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Lipscomb Bisons — verify manually
+  [!] Injury data unreliable for Florida Gulf Coast Eagles — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Florida Gulf Coast Eagles by 2.7
+
+SUMMARY
+----------------------------------------
+  Lipscomb Bisons is 5-5 and stable over the last 10 games; Florida Gulf Coast Eagles is 6-4 and stable.
+  Across 10 common opponents, the model found an edge of Lipscomb Bisons outperformed Florida Gulf Coast Eagles vs shared opponents by +3.9 pts avg.
+  Lean: Model favors Florida Gulf Coast Eagles by 2.7 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  UIC FLAMES @ MURRAY STATE RACERS [NEUTRAL]
+  2026-03-06  |  Enterprise Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Murray State Racers N/A / UIC Flames N/A
+  Model spread  : Home -1.9
+  Model total   : 149.7
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Murray State Racers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  UIC Flames [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Murray State Racers: 4-6 over last 10 games
+    Avg score: 75-82  (margin: -6.2)
+    Home: 2-3  Away: 2-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Bradley Brav 78-87 | W(H) vs Evansville P 88-75 | L(A) vs Illinois Sta 61-78 | L(H) vs Belmont Brui 70-87 | W(A) vs Indiana Stat 74-72
+
+  UIC Flames: 6-4 over last 10 games
+    Avg score: 75-70  (margin: +5.3)
+    Home: 3-2  Away: 3-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Indiana Stat 63-79 | W(H) vs Bradley Brav 93-86 | L(H) vs Valparaiso B 67-71 | W(A) vs Evansville P 84-46 | W(H) vs Illinois Sta 83-56
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Murray State                          UIC Flames
+----------------------------------------------------------------------------------------------------
+Evansville Purple Aces     2026-02-21  W(H)     88-75   +13  ||  2026-02-19  W(A)     84-46   +38
+Belmont Bruins             2026-02-15  L(H)     70-87   -17  ||  2026-02-07  L(H)     62-68    -6
+Illinois State Redbirds    2026-02-19  L(A)     61-78   -17  ||  2026-02-15  W(H)     83-56   +27
+Northern Iowa Panthers     2026-02-10  L(H)     60-89   -29  ||  2026-01-14  W(A)     69-61    +8
+Indiana State Sycamores    2026-02-13  W(A)     74-72    +2  ||  2026-03-01  L(A)     63-79   -16
+Drake Bulldogs             2026-01-22  L(A)    90-101   -11  ||  2026-02-13  W(A)     80-70   +10
+Bradley Braves             2026-03-01  L(A)     78-87    -9  ||  2026-02-25  W(H)     93-86    +7
+Southern Illinois Salukis  2026-02-07  W(A)     91-81   +10  ||  2026-02-01  W(A)     68-66    +2
+Valparaiso Beacons         2026-01-10  W(H)     92-79   +13  ||  2026-02-21  L(H)     67-71    -4
+----------------------------------------------------------------------------------------------------
+Avg margin — Murray State Racers: -5.0  |  UIC Flames: +7.3
+Edge: UIC Flames outperformed Murray State Racers vs shared opponents by 12.3 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Offensive efficiency edge: Murray State (ORtg gap: 5.7 pts/100)
+  • Pace mismatch: Murray State wants to run, Illinois-Chicago prefers slower pace (gap: 4.8 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Murray State adj_o=115.9 adj_d=N/A | Illinois-Chicago adj_o=110.2 adj_d=N/A → raw margin=+0.6
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: Murray State Racers avg -5.0 vs UIC Flames avg +7.3 → -2.5 pts
+  Projected total: 149.7
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Murray State Racers — verify manually
+  [!] Injury data unreliable for UIC Flames — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Murray State Racers by 1.9
+
+SUMMARY
+----------------------------------------
+  Murray State Racers is 4-6 and inconsistent over the last 10 games; UIC Flames is 6-4 and inconsistent.
+  Across 9 common opponents, the model found an edge of UIC Flames outperformed Murray State Racers vs shared opponents by 12.3 pts avg.
+  Lean: Model favors Murray State Racers by 1.9 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  THE CITADEL BULLDOGS @ CHATTANOOGA MOCS [NEUTRAL]
+  2026-03-06  |  Harrah's Cherokee Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Chattanooga Mocs N/A / The Citadel Bulldogs N/A
+  Model spread  : Home +3.6
+  Model total   : 137.3
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Chattanooga Mocs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  The Citadel Bulldogs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Chattanooga Mocs: 4-6 over last 10 games
+    Avg score: 76-79  (margin: -2.4)
+    Home: 2-4  Away: 2-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(H) vs VMI Keydets 86-79 | L(H) vs UNC Greensbo 80-85 | W(A) vs The Citadel  93-72 | W(A) vs Mercer Bears 94-90 | L(H) vs Western Caro 76-81
+
+  The Citadel Bulldogs: 4-6 over last 10 games
+    Avg score: 69-76  (margin: -7.4)
+    Home: 2-3  Away: 2-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Wofford Terr 93-90 | L(A) vs Furman Palad 51-72 | L(H) vs Chattanooga  72-93 | L(H) vs Samford Bull 75-78 | L(H) vs Mercer Bears 54-70
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Chattanooga                         The Citadel 
+----------------------------------------------------------------------------------------------------
+Bellarmine Knights         2025-12-18  L(A)     64-79   -15  ||  2025-11-25  L(H)     58-70   -12
+East Tennessee State Buccaneers  2026-02-12  L(A)     61-73   -12  ||  2026-01-24  L(A)     55-84   -29
+Samford Bulldogs           2026-01-24  L(A)     64-75   -11  ||  2026-02-20  L(H)     75-78    -3
+Mercer Bears               2026-02-20  W(A)     94-90    +4  ||  2026-02-14  L(H)     54-70   -16
+VMI Keydets                2026-02-28  W(H)     86-79    +7  ||  2026-01-30  W(H)     80-56   +24
+Western Carolina Catamounts  2026-02-14  L(H)     76-81    -5  ||  2026-02-11  L(A)     49-87   -38
+Furman Paladins            2026-02-01  L(A)     70-75    -5  ||  2026-02-25  L(A)     51-72   -21
+UNC Greensboro Spartans    2026-02-27  L(H)     80-85    -5  ||  2026-01-31  W(H)     71-66    +5
+Wofford Terriers           2026-01-29  L(H)     55-81   -26  ||  2026-02-28  W(A)     93-90    +3
+----------------------------------------------------------------------------------------------------
+Avg margin — Chattanooga Mocs: -7.6  |  The Citadel Bulldogs: -9.7
+Edge: Chattanooga Mocs outperformed The Citadel Bulldogs vs shared opponents by +2.1 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Chattanooga (SRS gap: 6.4 pts)
+  • Offensive efficiency edge: Chattanooga (ORtg gap: 7.2 pts/100)
+  • Pace mismatch: Chattanooga wants to run, The Citadel prefers slower pace (gap: 3.1 poss/40)
+  • The Citadel is three-heavy (50% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Chattanooga adj_o=112.0 adj_d=N/A | The Citadel adj_o=104.8 adj_d=N/A → raw margin=+3.2
+  Neutral site: no home court adjustment
+  Projected total: 137.3
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Chattanooga Mocs — verify manually
+  [!] Injury data unreliable for The Citadel Bulldogs — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors The Citadel Bulldogs by 3.6
+
+SUMMARY
+----------------------------------------
+  Chattanooga Mocs is 4-6 and inconsistent over the last 10 games; The Citadel Bulldogs is 4-6 and inconsistent.
+  Across 9 common opponents, the model found an edge of Chattanooga Mocs outperformed The Citadel Bulldogs vs shared opponents by +2.1 pts avg.
+  Lean: Model favors The Citadel Bulldogs by 3.6 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  SOUTHERN MISS GOLDEN EAGLES @ TEXAS STATE BOBCATS [NEUTRAL]
+  2026-03-06  |  Pensacola Bay Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Texas State Bobcats N/A / Southern Miss Golden Eagles N/A
+  Model spread  : Home -2.1
+  Model total   : 139.3
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Texas State Bobcats [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Southern Miss Golden Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Texas State Bobcats: 8-2 over last 10 games
+    Avg score: 74-70  (margin: +3.9)
+    Home: 6-0  Away: 2-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 8  |  Pct vs ranked: 100%
+    Last 5: W(H) vs App State Mo 60-57 | L(A) vs Louisiana Ra 54-67 | W(A) vs South Alabam 90-82 | W(H) vs UL Monroe Wa 95-84 | W(H) vs Troy Trojans 74-62
+
+  Southern Miss Golden Eagles: 6-4 over last 10 games
+    Avg score: 75-74  (margin: +1.5)
+    Home: 4-2  Away: 1-2  Neutral: 1-0
+    Trend: Improving  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(N) vs James Madiso 86-80 | W(A) vs South Alabam 68-55 | L(A) vs Arkansas Sta 84-89 | W(H) vs Old Dominion 86-81 | W(H) vs Troy Trojans 69-65
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Texas State                         Southern Mis
+----------------------------------------------------------------------------------------------------
+Marshall Thundering Herd   2026-01-29  W(H)     72-68    +4  ||  2026-02-05  L(A)     77-81    -4
+Old Dominion Monarchs      2026-01-31  W(H)     81-64   +17  ||  2026-02-21  W(H)     86-81    +5
+South Alabama Jaguars      2026-02-20  W(A)     90-82    +8  ||  2026-02-28  W(A)     68-55   +13
+Troy Trojans               2026-02-12  W(H)     74-62   +12  ||  2026-02-15  W(H)     69-65    +4
+Coastal Carolina Chanticleers  2026-01-23  L(A)     70-72    -2  ||  2026-01-24  L(A)     67-85   -18
+App State Mountaineers     2026-02-28  W(H)     60-57    +3  ||  2026-01-30  L(H)     63-70    -7
+Arkansas State Red Wolves  2026-01-10  L(A)     82-83    -1  ||  2026-02-25  L(A)     84-89    -5
+UL Monroe Warhawks         2026-02-14  W(H)     95-84   +11  ||  2026-01-10  W(H)     70-60   +10
+James Madison Dukes        2026-01-24  L(A)     57-82   -25  ||  2026-03-05  W(N)     86-80    +6
+Louisiana Ragin' Cajuns    2026-02-21  L(A)     54-67   -13  ||  2026-01-03  W(A)     74-67    +7
+----------------------------------------------------------------------------------------------------
+Avg margin — Texas State Bobcats: +1.4  |  Southern Miss Golden Eagles: +1.1
+Edge: Roughly even vs shared opponents (margin diff: +0.3)
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Texas State adj_o=107.6 adj_d=N/A | Southern Mississippi adj_o=105.4 adj_d=N/A → raw margin=-0.7
+  Neutral site: no home court adjustment
+  Trend adjustment (Southern Miss Golden Eagles): improving → +1.5 pts
+  Projected total: 139.3
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Texas State Bobcats — verify manually
+  [!] Injury data unreliable for Southern Miss Golden Eagles — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Texas State Bobcats by 2.1
+
+SUMMARY
+----------------------------------------
+  Texas State Bobcats is 8-2 and inconsistent over the last 10 games; Southern Miss Golden Eagles is 6-4 and improving.
+  Across 10 common opponents, the model found an edge of Roughly even vs shared opponents (margin diff: +0.3).
+  Lean: Model favors Texas State Bobcats by 2.1 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  SACRED HEART PIONEERS @ MERRIMACK WARRIORS [NEUTRAL]
+  2026-03-06  |  Jim Whelan Boardwalk Hall
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Merrimack Warriors N/A / Sacred Heart Pioneers N/A
+  Model spread  : Home +1.7
+  Model total   : 136.9
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Merrimack Warriors [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Sacred Heart Pioneers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Merrimack Warriors: 9-1 over last 10 games
+    Avg score: 74-63  (margin: +11.1)
+    Home: 5-0  Away: 4-1  Neutral: 0-0
+    Trend: Declining  |  Quality wins (vs ranked): 9  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Niagara Purp 73-66 | L(A) vs Canisius Gol 62-67 | W(H) vs Iona Gaels 88-86 | W(H) vs Siena Saints 79-72 | W(A) vs Quinnipiac B 56-49
+
+  Sacred Heart Pioneers: 5-5 over last 10 games
+    Avg score: 77-78  (margin: -0.2)
+    Home: 3-1  Away: 1-4  Neutral: 1-0
+    Trend: Improving  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Iona Gaels 91-80 | W(H) vs Mount St. Ma 77-69 | L(A) vs Marist Red F 63-65 | L(A) vs Fairfield St 68-78 | W(H) vs Rider Broncs 86-75
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Merrimack Wa                        Sacred Heart
+----------------------------------------------------------------------------------------------------
+Mount St. Mary's Mountaineers  2026-02-06  W(A)     87-70   +17  ||  2026-02-28  W(H)     77-69    +8
+Fairfield Stags            2025-12-07  W(H)     74-63   +11  ||  2026-02-21  L(A)     68-78   -10
+Niagara Purple Eagles      2026-03-01  W(A)     73-66    +7  ||  2026-01-24  W(H)     71-70    +1
+Saint Peter's Peacocks     2026-01-24  W(H)     67-59    +8  ||  2026-02-14  W(H)     78-71    +7
+Canisius Golden Griffins   2026-02-28  L(A)     62-67    -5  ||  2026-01-23  W(H)     69-66    +3
+Manhattan Jaspers          2026-01-04  W(H)     73-66    +7  ||  2026-02-07  L(A)     68-80   -12
+Marist Red Foxes           2026-02-13  W(H)     81-56   +25  ||  2026-02-22  L(A)     63-65    -2
+Siena Saints               2026-02-21  W(H)     79-72    +7  ||  2026-01-15  W(A)     86-80    +6
+Iona Gaels                 2026-02-22  W(H)     88-86    +2  ||  2026-03-05  W(N)     91-80   +11
+Quinnipiac Bobcats         2026-02-15  W(A)     56-49    +7  ||  2026-01-31  W(A)     98-91    +7
+Rider Broncs               2026-02-08  W(A)     73-47   +26  ||  2026-02-15  W(H)     86-75   +11
+----------------------------------------------------------------------------------------------------
+Avg margin — Merrimack Warriors: +10.2  |  Sacred Heart Pioneers: +2.7
+Edge: Merrimack Warriors outperformed Sacred Heart Pioneers vs shared opponents by +7.5 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Merrimack (SRS gap: 6.4 pts)
+  • Pace mismatch: Sacred Heart wants to run, Merrimack prefers slower pace (gap: 4.8 poss/40)
+  • Sacred Heart is three-heavy (51% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Merrimack adj_o=107.3 adj_d=N/A | Sacred Heart adj_o=110.4 adj_d=N/A → raw margin=+3.2
+  Neutral site: no home court adjustment
+  Trend adjustment (Merrimack Warriors): declining → -1.5 pts
+  Trend adjustment (Sacred Heart Pioneers): improving → +1.5 pts
+  Shared-opponent adjustment: Merrimack Warriors avg +10.2 vs Sacred Heart Pioneers avg +2.7 → +1.5 pts
+  Projected total: 136.9
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Merrimack Warriors — verify manually
+  [!] Injury data unreliable for Sacred Heart Pioneers — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Sacred Heart Pioneers by 1.7
+
+SUMMARY
+----------------------------------------
+  Merrimack Warriors is 9-1 and declining over the last 10 games; Sacred Heart Pioneers is 5-5 and improving.
+  Across 11 common opponents, the model found an edge of Merrimack Warriors outperformed Sacred Heart Pioneers vs shared opponents by +7.5 pts avg.
+  Lean: Model favors Sacred Heart Pioneers by 1.7 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  LONGWOOD LANCERS @ UNC ASHEVILLE BULLDOGS [NEUTRAL]
+  2026-03-06  |  Freedom Hall (TN)
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : UNC Asheville Bulldogs N/A / Longwood Lancers N/A
+  Model spread  : Home -1.2
+  Model total   : 140.7
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  UNC Asheville Bulldogs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Longwood Lancers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  UNC Asheville Bulldogs: 6-4 over last 10 games
+    Avg score: 71-71  (margin: -0.3)
+    Home: 3-2  Away: 3-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Charleston S 75-92 | W(A) vs Gardner-Webb 77-71 | W(H) vs Radford High 74-73 | L(A) vs High Point P 48-74 | L(H) vs Presbyterian 57-58
+
+  Longwood Lancers: 5-5 over last 10 games
+    Avg score: 78-76  (margin: +2.2)
+    Home: 3-2  Away: 2-3  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Radford High 90-74 | W(A) vs Charleston S 107-96 | L(A) vs Presbyterian 65-72 | W(H) vs South Caroli 82-75 | L(H) vs UNC Ashevill 74-79
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (7 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          UNC Ashevill                        Longwood Lan
+----------------------------------------------------------------------------------------------------
+South Carolina Upstate Spartans  2026-02-04  W(H)     76-67    +9  ||  2026-02-14  W(H)     82-75    +7
+Charleston Southern Buccaneers  2026-02-28  L(H)     75-92   -17  ||  2026-02-21  W(A)    107-96   +11
+Radford Highlanders        2026-02-21  W(H)     74-73    +1  ||  2026-02-28  W(H)     90-74   +16
+High Point Panthers        2026-02-20  L(A)     48-74   -26  ||  2026-01-31  L(H)     59-71   -12
+Gardner-Webb Runnin' Bulldogs  2026-02-27  W(A)     77-71    +6  ||  2026-02-05  W(A)     86-66   +20
+Winthrop Eagles            2026-01-31  L(A)     71-84   -13  ||  2026-02-07  L(A)     74-79    -5
+Presbyterian Blue Hose     2026-02-14  L(H)     57-58    -1  ||  2026-02-20  L(A)     65-72    -7
+----------------------------------------------------------------------------------------------------
+Avg margin — UNC Asheville Bulldogs: -5.9  |  Longwood Lancers: +4.3
+Edge: Longwood Lancers outperformed UNC Asheville Bulldogs vs shared opponents by 10.2 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: UNC Asheville adj_o=107.4 adj_d=N/A | Longwood adj_o=108.1 adj_d=N/A → raw margin=+0.9
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: UNC Asheville Bulldogs avg -5.9 vs Longwood Lancers avg +4.3 → -2.0 pts
+  Projected total: 140.7
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for UNC Asheville Bulldogs — verify manually
+  [!] Injury data unreliable for Longwood Lancers — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors UNC Asheville Bulldogs by 1.2
+
+SUMMARY
+----------------------------------------
+  UNC Asheville Bulldogs is 6-4 and inconsistent over the last 10 games; Longwood Lancers is 5-5 and stable.
+  Across 7 common opponents, the model found an edge of Longwood Lancers outperformed UNC Asheville Bulldogs vs shared opponents by 10.2 pts avg.
+  Lean: Model favors UNC Asheville Bulldogs by 1.2 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  NORTHERN ILLINOIS HUSKIES @ AKRON ZIPS
+  2026-03-06  |  James A. Rhodes Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Akron Zips N/A / Northern Illinois Huskies N/A
+  Model spread  : Akron Zips +12.7
+  Model total   : 151.2
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Akron Zips [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Northern Illinois Huskies [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Akron Zips: 9-1 over last 10 games
+    Avg score: 83-72  (margin: +10.5)
+    Home: 4-0  Away: 5-1  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 9  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Central Mich 77-64 | W(A) vs Kent State G 92-70 | W(H) vs Buffalo Bull 99-85 | W(A) vs Ball State C 78-65 | W(A) vs Western Mich 90-73
+
+  Northern Illinois Huskies: 3-7 over last 10 games
+    Avg score: 64-78  (margin: -13.9)
+    Home: 1-4  Away: 2-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 3  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Kent State G 76-102 | L(H) vs Ball State C 43-79 | L(A) vs Toledo Rocke 69-79 | L(H) vs Ohio Bobcats 66-74 | W(A) vs Buffalo Bull 72-70
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                            Akron Zips                        Northern Ill
+----------------------------------------------------------------------------------------------------
+Ball State Cardinals       2026-02-20  W(A)     78-65   +13  ||  2026-02-28  L(H)     43-79   -36
+Miami (OH) RedHawks        2026-01-03  L(A)     73-76    -3  ||  2026-01-31  L(A)     61-85   -24
+Ohio Bobcats               2026-01-24  W(A)     86-65   +21  ||  2026-02-21  L(H)     66-74    -8
+Eastern Michigan Eagles    2026-02-03  W(A)     66-64    +2  ||  2026-01-13  L(A)     59-77   -18
+Massachusetts Minutemen    2026-02-14  W(H)     99-92    +7  ||  2026-01-17  W(H)     70-68    +2
+Western Michigan Broncos   2026-02-18  W(A)     90-73   +17  ||  2026-01-28  W(H)     85-65   +20
+Central Michigan Chippewas  2026-03-04  W(A)     77-64   +13  ||  2026-02-14  L(A)     46-88   -42
+Kent State Golden Flashes  2026-02-28  W(A)     92-70   +22  ||  2026-03-04  L(H)    76-102   -26
+Buffalo Bulls              2026-02-25  W(H)     99-85   +14  ||  2026-02-17  W(A)     72-70    +2
+Bowling Green Falcons      2026-01-10  W(A)     77-67   +10  ||  2026-02-12  L(H)     52-68   -16
+Toledo Rockets             2026-01-28  W(H)     91-81   +10  ||  2026-02-25  L(A)     69-79   -10
+----------------------------------------------------------------------------------------------------
+Avg margin — Akron Zips: +11.5  |  Northern Illinois Huskies: -14.2
+Edge: Akron Zips outperformed Northern Illinois Huskies vs shared opponents by +25.7 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Akron (SRS gap: 23.4 pts)
+  • Offensive efficiency edge: Akron (ORtg gap: 23.5 pts/100)
+  • Northern Illinois is three-heavy (45% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Akron adj_o=123.9 adj_d=N/A | Northern Illinois adj_o=100.4 adj_d=N/A → raw margin=+11.7
+  Home court advantage: Akron Zips -3.5 pts
+  Trend adjustment (Akron Zips): improving → +1.5 pts
+  Shared-opponent adjustment: Akron Zips avg +11.5 vs Northern Illinois Huskies avg -14.2 → +3.0 pts
+  Projected total: 151.2
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Akron Zips — verify manually
+  [!] Injury data unreliable for Northern Illinois Huskies — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Northern Illinois Huskies by 12.7
+
+SUMMARY
+----------------------------------------
+  Akron Zips is 9-1 and improving over the last 10 games; Northern Illinois Huskies is 3-7 and inconsistent.
+  Across 11 common opponents, the model found an edge of Akron Zips outperformed Northern Illinois Huskies vs shared opponents by +25.7 pts avg.
+  Lean: Model favors Northern Illinois Huskies by 12.7 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  BOWLING GREEN FALCONS @ EASTERN MICHIGAN EAGLES
+  2026-03-06  |  Gervin GameAbove Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Eastern Michigan Eagles N/A / Bowling Green Falcons N/A
+  Model spread  : Home -7.1
+  Model total   : 143.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Eastern Michigan Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Bowling Green Falcons [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Eastern Michigan Eagles: 1-9 over last 10 games
+    Avg score: 68-77  (margin: -8.5)
+    Home: 1-3  Away: 0-6  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 1  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Buffalo Bull 67-72 | L(H) vs Miami (OH) R 64-74 | L(A) vs Toledo Rocke 75-94 | W(H) vs Central Mich 66-54 | L(H) vs Western Mich 62-76
+
+  Bowling Green Falcons: 4-6 over last 10 games
+    Avg score: 72-74  (margin: -1.1)
+    Home: 3-3  Away: 1-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Massachusett 81-62 | L(H) vs Western Mich 79-88 | L(A) vs Miami (OH) R 77-91 | L(H) vs Kent State G 71-78 | W(H) vs Toledo Rocke 80-70
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Eastern Mich                        Bowling Gree
+----------------------------------------------------------------------------------------------------
+Akron Zips                 2026-02-03  L(H)     64-66    -2  ||  2026-01-10  L(H)     67-77   -10
+Ball State Cardinals       2026-01-07  W(A)     74-52   +22  ||  2026-02-04  W(H)     77-52   +25
+Miami (OH) RedHawks        2026-02-24  L(H)     64-74   -10  ||  2026-02-21  L(A)     77-91   -14
+Ohio Bobcats               2026-01-03  L(H)     67-68    -1  ||  2025-12-20  W(A)     68-58   +10
+Massachusetts Minutemen    2026-01-31  L(A)     67-70    -3  ||  2026-02-28  W(H)     81-62   +19
+Western Michigan Broncos   2026-02-14  L(H)     62-76   -14  ||  2026-02-25  L(H)     79-88    -9
+Central Michigan Chippewas  2026-02-17  W(H)     66-54   +12  ||  2026-02-01  L(A)     59-62    -3
+Kent State Golden Flashes  2026-02-12  L(A)     91-95    -4  ||  2026-02-18  L(H)     71-78    -7
+Northern Illinois Huskies  2026-01-13  W(H)     77-59   +18  ||  2026-02-12  W(A)     68-52   +16
+Buffalo Bulls              2026-03-03  L(A)     67-72    -5  ||  2026-01-28  L(H)     78-89   -11
+Toledo Rockets             2026-02-21  L(A)     75-94   -19  ||  2026-02-14  W(H)     80-70   +10
+----------------------------------------------------------------------------------------------------
+Avg margin — Eastern Michigan Eagles: -0.5  |  Bowling Green Falcons: +2.4
+Edge: Bowling Green Falcons outperformed Eastern Michigan Eagles vs shared opponents by 2.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Bowling Green (SRS gap: 6.1 pts)
+  • Offensive efficiency edge: Bowling Green (ORtg gap: 10.2 pts/100)
+  • Pace mismatch: Bowling Green wants to run, Eastern Michigan prefers slower pace (gap: 3.7 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Eastern Michigan adj_o=102.6 adj_d=N/A | Bowling Green adj_o=112.8 adj_d=N/A → raw margin=-3.0
+  Home court advantage: Eastern Michigan Eagles -3.5 pts
+  Shared-opponent adjustment: Eastern Michigan Eagles avg -0.5 vs Bowling Green Falcons avg +2.4 → -0.6 pts
+  Projected total: 143.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Eastern Michigan Eagles — verify manually
+  [!] Injury data unreliable for Bowling Green Falcons — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Eastern Michigan Eagles by 7.1
+
+SUMMARY
+----------------------------------------
+  Eastern Michigan Eagles is 1-9 and inconsistent over the last 10 games; Bowling Green Falcons is 4-6 and inconsistent.
+  Across 11 common opponents, the model found an edge of Bowling Green Falcons outperformed Eastern Michigan Eagles vs shared opponents by 2.9 pts avg.
+  Lean: Model favors Eastern Michigan Eagles by 7.1 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  VALPARAISO BEACONS @ BRADLEY BRAVES [NEUTRAL]
+  2026-03-07  |  Enterprise Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Bradley Braves N/A / Valparaiso Beacons N/A
+  Model spread  : Bradley Braves +1.8
+  Model total   : 138.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Bradley Braves [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Valparaiso Beacons [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Bradley Braves: 6-4 over last 10 games
+    Avg score: 76-74  (margin: +2.4)
+    Home: 4-1  Away: 2-3  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Murray State 87-78 | L(A) vs UIC Flames 86-93 | W(H) vs Illinois Sta 74-60 | L(A) vs Valparaiso B 72-79 | W(A) vs Southern Ill 70-60
+
+  Valparaiso Beacons: 7-3 over last 10 games
+    Avg score: 72-72  (margin: -0.2)
+    Home: 4-0  Away: 2-3  Neutral: 1-0
+    Trend: Improving  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Indiana Stat 63-62 | L(A) vs Evansville P 79-80 | W(H) vs Drake Bulldo 74-71 | W(A) vs UIC Flames 71-67 | W(H) vs Bradley Brav 79-72
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Bradley Brav                        Valparaiso B
+----------------------------------------------------------------------------------------------------
+UIC Flames                 2026-02-25  L(A)     86-93    -7  ||  2026-02-21  W(A)     71-67    +4
+Evansville Purple Aces     2026-01-14  W(A)     94-90    +4  ||  2026-02-28  L(A)     79-80    -1
+Belmont Bruins             2026-02-10  W(H)     95-84   +11  ||  2026-01-29  L(H)     77-78    -1
+Murray State Racers        2026-03-01  W(H)     87-78    +9  ||  2026-01-10  L(A)     79-92   -13
+Illinois State Redbirds    2026-02-22  W(H)     74-60   +14  ||  2026-02-13  L(A)     64-86   -22
+Northern Iowa Panthers     2026-02-07  L(A)     49-61   -12  ||  2026-01-17  W(H)     54-44   +10
+Indiana State Sycamores    2026-01-22  W(H)     75-68    +7  ||  2026-03-06  W(N)     63-62    +1
+Drake Bulldogs             2026-01-31  W(A)     87-73   +14  ||  2026-02-26  W(H)     74-71    +3
+Southern Illinois Salukis  2026-02-15  W(A)     70-60   +10  ||  2026-01-22  W(H)     69-63    +6
+----------------------------------------------------------------------------------------------------
+Avg margin — Bradley Braves: +5.6  |  Valparaiso Beacons: -1.4
+Edge: Bradley Braves outperformed Valparaiso Beacons vs shared opponents by +7.0 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Bradley adj_o=110.9 adj_d=N/A | Valparaiso adj_o=107.1 adj_d=N/A → raw margin=+1.9
+  Neutral site: no home court adjustment
+  Trend adjustment (Valparaiso Beacons): improving → +1.5 pts
+  Shared-opponent adjustment: Bradley Braves avg +5.6 vs Valparaiso Beacons avg -1.4 → +1.4 pts
+  Projected total: 138.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Bradley Braves — verify manually
+  [!] Injury data unreliable for Valparaiso Beacons — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Valparaiso Beacons by 1.8
+
+SUMMARY
+----------------------------------------
+  Bradley Braves is 6-4 and stable over the last 10 games; Valparaiso Beacons is 7-3 and improving.
+  Across 9 common opponents, the model found an edge of Bradley Braves outperformed Valparaiso Beacons vs shared opponents by +7.0 pts avg.
+  Lean: Model favors Valparaiso Beacons by 1.8 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  VCU RAMS @ DAYTON FLYERS
+  2026-03-07  |  UD Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Dayton Flyers N/A / VCU Rams N/A
+  Model spread  : Dayton Flyers -6.0
+  Model total   : 149.6
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Dayton Flyers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  VCU Rams [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Dayton Flyers: 7-3 over last 10 games
+    Avg score: 73-73  (margin: +0.0)
+    Home: 4-1  Away: 3-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Richmond Spi 65-60 | W(A) vs George Washi 68-66 | W(H) vs Saint Louis  77-62 | W(H) vs Duquesne Duk 78-66 | W(A) vs George Mason 82-67
+
+  VCU Rams: 9-1 over last 10 games
+    Avg score: 80-70  (margin: +9.7)
+    Home: 6-0  Away: 3-1  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 9  |  Pct vs ranked: 100%
+    Last 5: W(H) vs George Mason 70-65 | W(H) vs Fordham Rams 82-63 | L(A) vs Saint Louis  75-88 | W(H) vs George Washi 89-75 | W(A) vs Richmond Spi 78-67
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (12 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Dayton Flyer                            VCU Rams
+----------------------------------------------------------------------------------------------------
+La Salle Explorers         2026-01-21  L(A)     64-67    -3  ||  2026-02-11  W(A)     77-68    +9
+Loyola Chicago Ramblers    2026-01-17  W(H)     78-51   +27  ||  2026-01-31  W(H)     89-75   +14
+Richmond Spiders           2026-03-04  W(A)     65-60    +5  ||  2026-02-14  W(A)     78-67   +11
+Duquesne Dukes             2026-02-21  W(H)     78-66   +12  ||  2026-01-03  W(A)     93-80   +13
+Saint Louis Billikens      2026-02-25  W(H)     77-62   +15  ||  2026-02-21  L(A)     75-88   -13
+Fordham Rams               2025-12-31  W(H)     63-56    +7  ||  2026-02-28  W(H)     82-63   +19
+Saint Joseph's Hawks       2026-01-24  L(A)     74-81    -7  ||  2026-01-19  W(H)     79-72    +7
+George Mason Patriots      2026-02-19  W(A)     82-67   +15  ||  2026-03-04  W(H)     70-65    +5
+Rhode Island Rams          2026-01-28  L(H)     76-81    -5  ||  2026-01-14  W(A)     84-75    +9
+George Washington Revolutionaries  2026-02-28  W(A)     68-66    +2  ||  2026-02-18  W(H)     89-75   +14
+St. Bonaventure Bonnies    2026-02-04  W(H)     72-70    +2  ||  2025-12-31  W(H)     89-82    +7
+Davidson Wildcats          2026-02-15  W(H)     70-59   +11  ||  2026-01-24  W(A)     75-69    +6
+----------------------------------------------------------------------------------------------------
+Avg margin — Dayton Flyers: +6.8  |  VCU Rams: +8.4
+Edge: Roughly even vs shared opponents (margin diff: -1.6)
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Offensive efficiency edge: Virginia Commonwealth (ORtg gap: 9.4 pts/100)
+  • Virginia Commonwealth is three-heavy (44% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Dayton adj_o=108.9 adj_d=N/A | Virginia Commonwealth adj_o=118.3 adj_d=N/A → raw margin=-2.2
+  Home court advantage: Dayton Flyers -3.5 pts
+  Projected total: 149.6
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Dayton Flyers — verify manually
+  [!] Injury data unreliable for VCU Rams — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Dayton Flyers by 6.0
+
+SUMMARY
+----------------------------------------
+  Dayton Flyers is 7-3 and inconsistent over the last 10 games; VCU Rams is 9-1 and stable.
+  Across 12 common opponents, the model found an edge of Roughly even vs shared opponents (margin diff: -1.6).
+  Lean: Model favors Dayton Flyers by 6.0 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  PENNSYLVANIA QUAKERS @ BROWN BEARS
+  2026-03-07  |  Pizzitola Sports Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Brown Bears N/A / Pennsylvania Quakers N/A
+  Model spread  : Brown Bears -8.4
+  Model total   : 138.0
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Brown Bears [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Pennsylvania Quakers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Brown Bears: 2-8 over last 10 games
+    Avg score: 67-75  (margin: -7.6)
+    Home: 1-3  Away: 1-5  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 2  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Columbia Lio 62-80 | L(A) vs Cornell Big  80-86 | W(H) vs Princeton Ti 80-71 | L(A) vs Harvard Crim 53-56 | W(A) vs Dartmouth Bi 79-76
+
+  Pennsylvania Quakers: 6-4 over last 10 games
+    Avg score: 71-70  (margin: +1.1)
+    Home: 5-1  Away: 1-3  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Dartmouth Bi 80-71 | W(H) vs Harvard Crim 64-61 | L(A) vs Yale Bulldog 70-74 | W(H) vs Columbia Lio 76-67 | W(H) vs Cornell Big  82-76
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (7 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                           Brown Bears                        Pennsylvania
+----------------------------------------------------------------------------------------------------
+Dartmouth Big Green        2026-02-14  W(A)     79-76    +3  ||  2026-02-28  W(H)     80-71    +9
+Providence Friars          2025-12-10  L(A)     79-86    -7  ||  2025-11-12  L(A)    81-106   -25
+Yale Bulldogs              2026-02-07  L(A)     69-81   -12  ||  2026-02-21  L(A)     70-74    -4
+Harvard Crimson            2026-02-14  L(A)     53-56    -3  ||  2026-02-28  W(H)     64-61    +3
+Princeton Tigers           2026-02-21  W(H)     80-71    +9  ||  2026-02-07  W(H)     61-60    +1
+Cornell Big Red            2026-02-28  L(A)     80-86    -6  ||  2026-02-14  W(H)     82-76    +6
+Columbia Lions             2026-02-28  L(A)     62-80   -18  ||  2026-02-14  W(H)     76-67    +9
+----------------------------------------------------------------------------------------------------
+Avg margin — Brown Bears: -4.9  |  Pennsylvania Quakers: -0.1
+Edge: Pennsylvania Quakers outperformed Brown Bears vs shared opponents by 4.8 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Pennsylvania (SRS gap: 7.9 pts)
+  • Offensive efficiency edge: Pennsylvania (ORtg gap: 5.4 pts/100)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Brown adj_o=103.4 adj_d=N/A | Pennsylvania adj_o=108.8 adj_d=N/A → raw margin=-4.0
+  Home court advantage: Brown Bears -3.5 pts
+  Trend adjustment (Brown Bears): improving → +1.5 pts
+  Trend adjustment (Pennsylvania Quakers): improving → +1.5 pts
+  Shared-opponent adjustment: Brown Bears avg -4.9 vs Pennsylvania Quakers avg -0.1 → -1.0 pts
+  Projected total: 138.0
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Brown Bears — verify manually
+  [!] Injury data unreliable for Pennsylvania Quakers — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Brown Bears by 8.4
+
+SUMMARY
+----------------------------------------
+  Brown Bears is 2-8 and improving over the last 10 games; Pennsylvania Quakers is 6-4 and improving.
+  Across 7 common opponents, the model found an edge of Pennsylvania Quakers outperformed Brown Bears vs shared opponents by 4.8 pts avg.
+  Lean: Model favors Brown Bears by 8.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  WESTERN MICHIGAN BRONCOS @ KENT STATE GOLDEN FLASHES
+  2026-03-07  |  M.A.C. Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Kent State Golden Flashes N/A / Western Michigan Broncos N/A
+  Model spread  : Home +1.4
+  Model total   : 150.2
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Kent State Golden Flashes [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Western Michigan Broncos [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Kent State Golden Flashes: 7-3 over last 10 games
+    Avg score: 77-74  (margin: +2.4)
+    Home: 3-1  Away: 4-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Northern Ill 102-76 | L(H) vs Akron Zips 70-92 | W(H) vs Central Mich 83-81 | W(A) vs Bowling Gree 78-71 | W(A) vs Ball State C 75-68
+
+  Western Michigan Broncos: 2-8 over last 10 games
+    Avg score: 72-80  (margin: -7.9)
+    Home: 0-4  Away: 2-4  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 2  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Ball State C 71-74 | L(H) vs Miami (OH) R 67-69 | W(A) vs Bowling Gree 88-79 | L(A) vs Central Mich 70-83 | L(H) vs Akron Zips 73-90
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Kent State G                        Western Mich
+----------------------------------------------------------------------------------------------------
+Akron Zips                 2026-02-28  L(H)     70-92   -22  ||  2026-02-18  L(H)     73-90   -17
+Ball State Cardinals       2026-02-14  W(A)     75-68    +7  ||  2026-03-04  L(H)     71-74    -3
+Miami (OH) RedHawks        2026-01-21  L(H)   101-107    -6  ||  2026-02-27  L(H)     67-69    -2
+Ohio Bobcats               2026-01-28  W(H)     72-57   +15  ||  2026-02-04  L(A)     71-91   -20
+Eastern Michigan Eagles    2026-02-12  W(H)     95-91    +4  ||  2026-02-14  W(A)     76-62   +14
+Massachusetts Minutemen    2025-12-20  W(A)     69-59   +10  ||  2026-01-14  L(H)     82-85    -3
+Central Michigan Chippewas  2026-02-25  W(H)     83-81    +2  ||  2026-02-21  L(A)     70-83   -13
+Northern Illinois Huskies  2026-03-04  W(A)    102-76   +26  ||  2026-01-28  L(A)     65-85   -20
+Bowling Green Falcons      2026-02-18  W(A)     78-71    +7  ||  2026-02-25  W(A)     88-79    +9
+Buffalo Bulls              2026-01-13  W(A)     87-81    +6  ||  2025-12-20  L(H)     71-88   -17
+Toledo Rockets             2026-02-04  W(A)     75-72    +3  ||  2026-02-12  L(H)     79-90   -11
+----------------------------------------------------------------------------------------------------
+Avg margin — Kent State Golden Flashes: +4.7  |  Western Michigan Broncos: -7.5
+Edge: Kent State Golden Flashes outperformed Western Michigan Broncos vs shared opponents by +12.2 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Kent State (SRS gap: 7.9 pts)
+  • Offensive efficiency edge: Kent State (ORtg gap: 8.0 pts/100)
+  • Pace mismatch: Kent State wants to run, Western Michigan prefers slower pace (gap: 3.5 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Kent State adj_o=114.8 adj_d=N/A | Western Michigan adj_o=106.8 adj_d=N/A → raw margin=+3.9
+  Home court advantage: Kent State Golden Flashes -3.5 pts
+  Trend adjustment (Western Michigan Broncos): improving → +1.5 pts
+  Shared-opponent adjustment: Kent State Golden Flashes avg +4.7 vs Western Michigan Broncos avg -7.5 → +2.4 pts
+  Projected total: 150.2
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Kent State Golden Flashes — verify manually
+  [!] Injury data unreliable for Western Michigan Broncos — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Western Michigan Broncos by 1.4
+
+SUMMARY
+----------------------------------------
+  Kent State Golden Flashes is 7-3 and inconsistent over the last 10 games; Western Michigan Broncos is 2-8 and improving.
+  Across 11 common opponents, the model found an edge of Kent State Golden Flashes outperformed Western Michigan Broncos vs shared opponents by +12.2 pts avg.
+  Lean: Model favors Western Michigan Broncos by 1.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  CENTRAL MICHIGAN CHIPPEWAS @ BALL STATE CARDINALS
+  2026-03-07  |  Worthen Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Ball State Cardinals N/A / Central Michigan Chippewas N/A
+  Model spread  : Home -5.0
+  Model total   : 132.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Ball State Cardinals [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Central Michigan Chippewas [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Ball State Cardinals: 4-6 over last 10 games
+    Avg score: 65-69  (margin: -4.0)
+    Home: 1-3  Away: 3-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Western Mich 74-71 | W(A) vs Northern Ill 79-43 | W(H) vs Massachusett 74-73 | L(H) vs Akron Zips 65-78 | L(A) vs Ohio Bobcats 57-69
+
+  Central Michigan Chippewas: 5-5 over last 10 games
+    Avg score: 78-72  (margin: +6.0)
+    Home: 4-1  Away: 1-4  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Akron Zips 64-77 | W(A) vs Buffalo Bull 75-70 | L(A) vs Kent State G 81-83 | W(H) vs Western Mich 83-70 | L(A) vs Eastern Mich 54-66
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (14 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Ball State C                        Central Mich
+----------------------------------------------------------------------------------------------------
+Akron Zips                 2026-02-20  L(H)     65-78   -13  ||  2026-03-04  L(H)     64-77   -13
+Miami (OH) RedHawks        2025-12-20  L(H)     77-86    -9  ||  2026-01-14  L(A)    61-100   -39
+Ohio Bobcats               2026-02-18  L(A)     57-69   -12  ||  2025-12-30  L(H)     64-80   -16
+Wisconsin Badgers          2025-11-12  L(A)     55-86   -31  ||  2025-12-23  L(A)     61-88   -27
+Eastern Michigan Eagles    2026-01-07  L(H)     52-74   -22  ||  2026-02-17  L(A)     54-66   -12
+Massachusetts Minutemen    2026-02-25  W(H)     74-73    +1  ||  2026-02-04  L(A)     89-95    -6
+Western Michigan Broncos   2026-03-04  W(A)     74-71    +3  ||  2026-02-21  W(H)     83-70   +13
+App State Mountaineers     2025-11-08  W(H)     84-54   +30  ||  2025-11-04  W(H)     82-66   +16
+Kent State Golden Flashes  2026-02-14  L(H)     68-75    -7  ||  2026-02-25  L(A)     81-83    -2
+Northern Illinois Huskies  2026-02-28  W(A)     79-43   +36  ||  2026-02-14  W(H)     88-46   +42
+Buffalo Bulls              2026-02-12  L(H)     53-63   -10  ||  2026-02-28  W(A)     75-70    +5
+Bowling Green Falcons      2026-02-04  L(A)     52-77   -25  ||  2026-02-01  W(H)     62-59    +3
+Toledo Rockets             2026-01-31  L(A)     55-73   -18  ||  2026-01-03  L(H)     75-78    -3
+Louisiana Ragin' Cajuns    2025-11-04  W(H)     75-64   +11  ||  2026-02-07  L(A)     80-85    -5
+----------------------------------------------------------------------------------------------------
+Avg margin — Ball State Cardinals: -4.7  |  Central Michigan Chippewas: -3.1
+Edge: Roughly even vs shared opponents (margin diff: -1.6)
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Offensive efficiency edge: Central Michigan (ORtg gap: 5.2 pts/100)
+  • Pace mismatch: Central Michigan wants to run, Ball State prefers slower pace (gap: 3.5 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Ball State adj_o=100.9 adj_d=N/A | Central Michigan adj_o=106.1 adj_d=N/A → raw margin=-1.2
+  Home court advantage: Ball State Cardinals -3.5 pts
+  Projected total: 132.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Ball State Cardinals — verify manually
+  [!] Injury data unreliable for Central Michigan Chippewas — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Ball State Cardinals by 5.0
+
+SUMMARY
+----------------------------------------
+  Ball State Cardinals is 4-6 and inconsistent over the last 10 games; Central Michigan Chippewas is 5-5 and inconsistent.
+  Across 14 common opponents, the model found an edge of Roughly even vs shared opponents (margin diff: -1.6).
+  Lean: Model favors Ball State Cardinals by 5.0 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  COLUMBIA LIONS @ HARVARD CRIMSON
+  2026-03-07  |  Lavietes Pavilion
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Harvard Crimson N/A / Columbia Lions N/A
+  Model spread  : Home -5.5
+  Model total   : 138.2
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Harvard Crimson [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Columbia Lions [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Harvard Crimson: 7-3 over last 10 games
+    Avg score: 67-63  (margin: +3.9)
+    Home: 2-2  Away: 5-1  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Princeton Ti 58-56 | L(A) vs Pennsylvania 61-64 | W(A) vs Cornell Big  73-54 | W(H) vs Brown Bears 56-53 | L(H) vs Yale Bulldog 75-76
+
+  Columbia Lions: 4-6 over last 10 games
+    Avg score: 70-72  (margin: -2.3)
+    Home: 2-4  Away: 2-2  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Brown Bears 80-62 | L(H) vs Yale Bulldog 54-60 | L(H) vs Dartmouth Bi 63-64 | L(A) vs Pennsylvania 67-76 | W(A) vs Princeton Ti 75-65
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (8 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Harvard Crim                        Columbia Lio
+----------------------------------------------------------------------------------------------------
+Dartmouth Big Green        2026-02-07  W(A)     71-58   +13  ||  2026-02-21  L(H)     63-64    -1
+Boston University Terriers  2025-11-22  L(N)     74-75    -1  ||  2025-11-19  W(H)     54-49    +5
+Yale Bulldogs              2026-02-14  L(H)     75-76    -1  ||  2026-02-28  L(H)     54-60    -6
+Penn St Abington Nittany Lions  2025-11-19  L(A)     80-84    -4  ||  2025-12-31  W(H)    106-51   +55
+Princeton Tigers           2026-02-28  W(A)     58-56    +2  ||  2026-02-14  W(A)     75-65   +10
+Brown Bears                2026-02-14  W(H)     56-53    +3  ||  2026-02-28  W(H)     80-62   +18
+Cornell Big Red            2026-02-21  W(A)     73-54   +19  ||  2026-02-07  L(H)     67-88   -21
+Pennsylvania Quakers       2026-02-28  L(A)     61-64    -3  ||  2026-02-14  L(A)     67-76    -9
+----------------------------------------------------------------------------------------------------
+Avg margin — Harvard Crimson: +3.5  |  Columbia Lions: +6.4
+Edge: Columbia Lions outperformed Harvard Crimson vs shared opponents by 2.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Pace mismatch: Columbia wants to run, Harvard prefers slower pace (gap: 3.7 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Harvard adj_o=108.5 adj_d=N/A | Columbia adj_o=112.7 adj_d=N/A → raw margin=+0.1
+  Home court advantage: Harvard Crimson -3.5 pts
+  Trend adjustment (Columbia Lions): improving → +1.5 pts
+  Shared-opponent adjustment: Harvard Crimson avg +3.5 vs Columbia Lions avg +6.4 → -0.6 pts
+  Projected total: 138.2
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Harvard Crimson — verify manually
+  [!] Injury data unreliable for Columbia Lions — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Harvard Crimson by 5.5
+
+SUMMARY
+----------------------------------------
+  Harvard Crimson is 7-3 and stable over the last 10 games; Columbia Lions is 4-6 and improving.
+  Across 8 common opponents, the model found an edge of Columbia Lions outperformed Harvard Crimson vs shared opponents by 2.9 pts avg.
+  Lean: Model favors Harvard Crimson by 5.5 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  UCF KNIGHTS @ WEST VIRGINIA MOUNTAINEERS
+  2026-03-07  |  WVU Coliseum
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : West Virginia Mountaineers N/A / UCF Knights N/A
+  Model spread  : Home -6.4
+  Model total   : 143.5
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  West Virginia Mountaineers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  UCF Knights [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  West Virginia Mountaineers: 4-6 over last 10 games
+    Avg score: 64-66  (margin: -1.2)
+    Home: 2-3  Away: 2-3  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Kansas State 63-65 | W(H) vs BYU Cougars 79-71 | L(A) vs Oklahoma Sta 84-91 | L(A) vs TCU Horned F 54-60 | L(H) vs Utah Utes 56-61
+
+  UCF Knights: 5-5 over last 10 games
+    Avg score: 80-82  (margin: -2.2)
+    Home: 3-3  Away: 2-2  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Oklahoma Sta 104-111 | L(H) vs Baylor Bears 86-87 | W(A) vs BYU Cougars 97-84 | W(A) vs Utah Utes 73-71 | W(H) vs TCU Horned F 82-71
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (16 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          West Virgini                         UCF Knights
+----------------------------------------------------------------------------------------------------
+BYU Cougars                2026-02-28  W(H)     79-71    +8  ||  2026-02-25  W(A)     97-84   +13
+Arizona Wildcats           2026-01-24  L(A)     53-88   -35  ||  2026-01-17  L(H)     77-84    -7
+Oklahoma State Cowboys     2026-02-25  L(A)     84-91    -7  ||  2026-03-04  L(H)   104-111    -7
+Pittsburgh Panthers        2025-11-13  W(H)     71-49   +22  ||  2025-11-21  W(N)     77-67   +10
+Utah Utes                  2026-02-19  L(H)     56-61    -5  ||  2026-02-22  W(A)     73-71    +2
+Iowa State Cyclones        2026-01-03  L(A)     59-80   -21  ||  2026-01-21  L(A)     57-87   -30
+Colorado Buffaloes         2026-01-17  W(H)     72-61   +11  ||  2026-01-24  W(A)     95-86    +9
+Houston Cougars            2026-01-14  L(A)     48-77   -29  ||  2026-02-05  L(A)     55-79   -24
+Kansas Jayhawks            2026-01-10  W(H)     86-75   +11  ||  2026-01-03  W(H)     81-75    +6
+Towson Tigers              2025-11-21  L(N)     67-70    -3  ||  2025-12-07  W(H)     86-61   +25
+Cincinnati Bearcats        2026-02-06  W(A)     59-54    +5  ||  2026-02-08  L(A)     72-92   -20
+Baylor Bears               2026-01-31  L(H)     53-63   -10  ||  2026-03-01  L(H)     86-87    -1
+Texas Tech Red Raiders     2026-02-08  L(H)     63-70    -7  ||  2026-01-31  W(H)     88-80    +8
+Arizona State Sun Devils   2026-01-22  W(A)     75-63   +12  ||  2026-01-28  W(H)     79-76    +3
+Kansas State Wildcats      2026-03-04  L(A)     63-65    -2  ||  2026-01-15  W(A)     82-73    +9
+TCU Horned Frogs           2026-02-21  L(A)     54-60    -6  ||  2026-02-18  W(H)     82-71   +11
+----------------------------------------------------------------------------------------------------
+Avg margin — West Virginia Mountaineers: -3.5  |  UCF Knights: +0.4
+Edge: UCF Knights outperformed West Virginia Mountaineers vs shared opponents by 3.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Offensive efficiency edge: UCF (ORtg gap: 8.7 pts/100)
+  • Pace mismatch: UCF wants to run, West Virginia prefers slower pace (gap: 7.1 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: West Virginia adj_o=107.6 adj_d=N/A | UCF adj_o=116.3 adj_d=N/A → raw margin=-0.6
+  Home court advantage: West Virginia Mountaineers -3.5 pts
+  Trend adjustment (UCF Knights): improving → +1.5 pts
+  Shared-opponent adjustment: West Virginia Mountaineers avg -3.5 vs UCF Knights avg +0.4 → -0.8 pts
+  Projected total: 143.5
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for West Virginia Mountaineers — verify manually
+  [!] Injury data unreliable for UCF Knights — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors West Virginia Mountaineers by 6.4
+
+SUMMARY
+----------------------------------------
+  West Virginia Mountaineers is 4-6 and stable over the last 10 games; UCF Knights is 5-5 and improving.
+  Across 16 common opponents, the model found an edge of UCF Knights outperformed West Virginia Mountaineers vs shared opponents by 3.9 pts avg.
+  Lean: Model favors West Virginia Mountaineers by 6.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  GEORGIA SOUTHERN EAGLES @ SOUTH ALABAMA JAGUARS [NEUTRAL]
+  2026-03-07  |  Pensacola Bay Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : South Alabama Jaguars N/A / Georgia Southern Eagles N/A
+  Model spread  : Home +3.8
+  Model total   : 144.9
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  South Alabama Jaguars [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Georgia Southern Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  South Alabama Jaguars: 6-4 over last 10 games
+    Avg score: 75-72  (margin: +3.7)
+    Home: 4-2  Away: 2-2  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: L(H) vs Southern Mis 55-68 | W(H) vs UL Monroe Wa 89-54 | W(H) vs Troy Trojans 65-54 | L(H) vs Texas State  82-90 | L(A) vs Marshall Thu 80-84
+
+  Georgia Southern Eagles: 4-6 over last 10 games
+    Avg score: 77-79  (margin: -2.6)
+    Home: 1-2  Away: 1-4  Neutral: 2-0
+    Trend: Stable  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Arkansas Sta 80-77 | W(N) vs Old Dominion 88-84 | W(A) vs Marshall Thu 99-82 | L(A) vs James Madiso 66-82 | L(A) vs App State Mo 74-89
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          South Alabam                        Georgia Sout
+----------------------------------------------------------------------------------------------------
+Marshall Thundering Herd   2026-02-17  L(A)     80-84    -4  ||  2026-02-28  W(A)     99-82   +17
+UTSA Roadrunners           2025-11-30  W(A)     82-58   +24  ||  2025-11-26  L(N)     64-77   -13
+Texas State Bobcats        2026-02-20  L(H)     82-90    -8  ||  2026-02-05  L(H)     71-77    -6
+Troy Trojans               2026-02-21  W(H)     65-54   +11  ||  2026-01-24  L(H)     78-83    -5
+Coastal Carolina Chanticleers  2026-01-30  W(H)     53-48    +5  ||  2026-01-17  L(H)     75-79    -4
+Georgia State Panthers     2026-02-01  W(H)     69-67    +2  ||  2026-02-20  L(A)     64-66    -2
+App State Mountaineers     2026-02-04  L(A)     57-65    -8  ||  2026-02-21  L(A)     74-89   -15
+Arkansas State Red Wolves  2026-02-14  W(A)     92-88    +4  ||  2026-03-06  W(N)     80-77    +3
+UL Monroe Warhawks         2026-02-26  W(H)     89-54   +35  ||  2026-01-30  W(N)     79-76    +3
+James Madison Dukes        2026-01-23  W(A)     90-83    +7  ||  2026-02-26  L(A)     66-82   -16
+Louisiana Ragin' Cajuns    2026-01-17  L(H)     56-59    -3  ||  2026-01-31  L(A)     60-69    -9
+----------------------------------------------------------------------------------------------------
+Avg margin — South Alabama Jaguars: +5.9  |  Georgia Southern Eagles: -4.3
+Edge: South Alabama Jaguars outperformed Georgia Southern Eagles vs shared opponents by +10.2 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Pace mismatch: Georgia Southern wants to run, South Alabama prefers slower pace (gap: 5.6 poss/40)
+  • Georgia Southern is three-heavy (48% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: South Alabama adj_o=110.0 adj_d=N/A | Georgia Southern adj_o=111.1 adj_d=N/A → raw margin=+1.8
+  Neutral site: no home court adjustment
+  Shared-opponent adjustment: South Alabama Jaguars avg +5.9 vs Georgia Southern Eagles avg -4.3 → +2.0 pts
+  Projected total: 144.9
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for South Alabama Jaguars — verify manually
+  [!] Injury data unreliable for Georgia Southern Eagles — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Georgia Southern Eagles by 3.8
+
+SUMMARY
+----------------------------------------
+  South Alabama Jaguars is 6-4 and inconsistent over the last 10 games; Georgia Southern Eagles is 4-6 and stable.
+  Across 11 common opponents, the model found an edge of South Alabama Jaguars outperformed Georgia Southern Eagles vs shared opponents by +10.2 pts avg.
+  Lean: Model favors Georgia Southern Eagles by 3.8 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  FAIRFIELD STAGS @ SAINT PETER'S PEACOCKS [NEUTRAL]
+  2026-03-07  |  Jim Whelan Boardwalk Hall
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Saint Peter's Peacocks N/A / Fairfield Stags N/A
+  Model spread  : Home -0.6
+  Model total   : 137.9
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Saint Peter's Peacocks [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Fairfield Stags [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Saint Peter's Peacocks: 6-4 over last 10 games
+    Avg score: 71-70  (margin: +1.7)
+    Home: 4-0  Away: 2-4  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Marist Red F 63-56 | W(H) vs Manhattan Ja 75-65 | L(A) vs Siena Saints 63-72 | L(A) vs Iona Gaels 64-72 | W(H) vs Fairfield St 83-74
+
+  Fairfield Stags: 7-3 over last 10 games
+    Avg score: 72-71  (margin: +1.2)
+    Home: 3-2  Away: 3-1  Neutral: 1-0
+    Trend: Improving  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Manhattan Ja 71-60 | L(H) vs Mount St. Ma 47-69 | W(H) vs Siena Saints 72-58 | W(A) vs Quinnipiac B 85-79 | W(H) vs Sacred Heart 78-68
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (12 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Saint Peter'                        Fairfield St
+----------------------------------------------------------------------------------------------------
+Mount St. Mary's Mountaineers  2026-01-31  W(H)     66-58    +8  ||  2026-03-01  L(H)     47-69   -22
+Niagara Purple Eagles      2025-12-07  W(H)     71-43   +28  ||  2026-01-23  W(H)     62-61    +1
+Canisius Golden Griffins   2025-12-06  W(H)     69-57   +12  ||  2026-01-25  W(H)     61-55    +6
+Manhattan Jaspers          2026-02-28  W(H)     75-65   +10  ||  2026-03-06  W(N)     71-60   +11
+Marist Red Foxes           2026-03-01  W(A)     63-56    +7  ||  2026-02-08  W(H)     63-60    +3
+Siena Saints               2026-02-22  L(A)     63-72    -9  ||  2026-02-28  W(H)     72-58   +14
+Sacred Heart Pioneers      2026-02-14  L(A)     71-78    -7  ||  2026-02-21  W(H)     78-68   +10
+Iona Gaels                 2026-02-21  L(A)     64-72    -8  ||  2026-01-31  W(A)     71-70    +1
+Quinnipiac Bobcats         2026-01-15  W(A)     74-70    +4  ||  2026-02-22  W(A)     85-79    +6
+Rider Broncs               2026-02-01  L(A)     78-81    -3  ||  2026-01-10  W(H)     68-62    +6
+Merrimack Warriors         2026-01-24  L(A)     59-67    -8  ||  2025-12-07  L(A)     63-74   -11
+Seton Hall Pirates         2025-11-04  L(A)     50-77   -27  ||  2025-11-11  L(A)     59-82   -23
+----------------------------------------------------------------------------------------------------
+Avg margin — Saint Peter's Peacocks: +0.6  |  Fairfield Stags: +0.2
+Edge: Roughly even vs shared opponents (margin diff: +0.4)
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • No standout matchup edges identified from available stats.
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Saint Peter's adj_o=107.3 adj_d=N/A | Fairfield adj_o=109.9 adj_d=N/A → raw margin=+0.8
+  Neutral site: no home court adjustment
+  Trend adjustment (Fairfield Stags): improving → +1.5 pts
+  Projected total: 137.9
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Saint Peter's Peacocks — verify manually
+  [!] Injury data unreliable for Fairfield Stags — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  Saint Peter's Peacocks is 6-4 and stable over the last 10 games; Fairfield Stags is 7-3 and improving.
+  Across 12 common opponents, the model found an edge of Roughly even vs shared opponents (margin diff: +0.4).
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  PRESBYTERIAN BLUE HOSE @ RADFORD HIGHLANDERS [NEUTRAL]
+  2026-03-07  |  Freedom Hall (TN)
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Radford Highlanders N/A / Presbyterian Blue Hose N/A
+  Model spread  : Home +0.2
+  Model total   : 143.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Radford Highlanders [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Presbyterian Blue Hose [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Radford Highlanders: 5-5 over last 10 games
+    Avg score: 80-79  (margin: +1.4)
+    Home: 3-2  Away: 2-3  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Longwood Lan 74-90 | W(H) vs South Caroli 71-59 | L(A) vs UNC Ashevill 73-74 | W(H) vs Gardner-Webb 82-70 | W(H) vs Charleston S 90-80
+
+  Presbyterian Blue Hose: 3-7 over last 10 games
+    Avg score: 72-76  (margin: -3.7)
+    Home: 2-3  Away: 1-4  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 3  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Winthrop Eag 70-74 | L(H) vs High Point P 73-79 | L(A) vs South Caroli 74-76 | W(H) vs Longwood Lan 72-65 | W(A) vs UNC Ashevill 58-57
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Radford High                        Presbyterian
+----------------------------------------------------------------------------------------------------
+South Carolina Upstate Spartans  2026-02-27  W(H)     71-59   +12  ||  2026-02-21  L(A)     74-76    -2
+Morehead State Eagles      2025-12-14  W(H)    107-77   +30  ||  2025-12-06  W(H)     80-72    +8
+Charleston Southern Buccaneers  2026-02-14  W(H)     90-80   +10  ||  2026-02-13  L(A)     67-84   -17
+UNC Asheville Bulldogs     2026-02-21  L(A)     73-74    -1  ||  2026-02-14  W(A)     58-57    +1
+South Carolina Gamecocks   2025-11-19  L(A)     58-87   -29  ||  2025-11-13  L(A)     61-81   -20
+High Point Panthers        2026-02-08  L(A)     77-86    -9  ||  2026-02-27  L(H)     73-79    -6
+Longwood Lancers           2026-02-28  L(A)     74-90   -16  ||  2026-02-20  W(H)     72-65    +7
+Gardner-Webb Runnin' Bulldogs  2026-02-20  W(H)     82-70   +12  ||  2026-02-07  W(H)     68-62    +6
+Winthrop Eagles            2026-02-05  L(H)     78-80    -2  ||  2026-02-28  L(A)     70-74    -4
+----------------------------------------------------------------------------------------------------
+Avg margin — Radford Highlanders: +0.8  |  Presbyterian Blue Hose: -3.0
+Edge: Radford Highlanders outperformed Presbyterian Blue Hose vs shared opponents by +3.8 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Pace mismatch: Radford wants to run, Presbyterian prefers slower pace (gap: 5.8 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Radford adj_o=111.0 adj_d=N/A | Presbyterian adj_o=107.1 adj_d=N/A → raw margin=+0.9
+  Neutral site: no home court adjustment
+  Trend adjustment (Presbyterian Blue Hose): improving → +1.5 pts
+  Shared-opponent adjustment: Radford Highlanders avg +0.8 vs Presbyterian Blue Hose avg -3.0 → +0.8 pts
+  Projected total: 143.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Radford Highlanders — verify manually
+  [!] Injury data unreliable for Presbyterian Blue Hose — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  Radford Highlanders is 5-5 and stable over the last 10 games; Presbyterian Blue Hose is 3-7 and improving.
+  Across 9 common opponents, the model found an edge of Radford Highlanders outperformed Presbyterian Blue Hose vs shared opponents by +3.8 pts avg.
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  ST. JOHN'S RED STORM @ SETON HALL PIRATES
+  2026-03-07  |  Prudential Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Seton Hall Pirates N/A / St. John's Red Storm N/A
+  Model spread  : Home -9.6
+  Model total   : 144.6
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Seton Hall Pirates [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  St. John's Red Storm [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Seton Hall Pirates: 6-4 over last 10 games
+    Avg score: 68-66  (margin: +2.1)
+    Home: 4-1  Away: 2-3  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Xavier Muske 77-68 | L(A) vs UConn Huskie 67-71 | W(H) vs Georgetown H 51-47 | L(H) vs DePaul Blue  57-69 | W(A) vs Butler Bulld 63-56
+
+  St. John's Red Storm: 9-1 over last 10 games
+    Avg score: 76-67  (margin: +9.6)
+    Home: 6-0  Away: 3-1  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 9  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Georgetown H 72-69 | W(H) vs Villanova Wi 89-57 | L(A) vs UConn Huskie 40-72 | W(H) vs Creighton Bl 81-52 | W(A) vs Marquette Go 76-70
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Seton Hall P                        St. John's R
+----------------------------------------------------------------------------------------------------
+Georgetown Hoyas           2026-02-21  W(H)     51-47    +4  ||  2026-03-04  W(H)     72-69    +3
+UConn Huskies              2026-02-28  L(A)     67-71    -4  ||  2026-02-26  L(A)     40-72   -32
+Providence Friars          2026-02-12  W(H)     87-80    +7  ||  2026-02-14  W(A)     79-69   +10
+Villanova Wildcats         2026-02-04  L(A)     60-72   -12  ||  2026-03-01  W(H)     89-57   +32
+DePaul Blue Demons         2026-02-19  L(H)     57-69   -12  ||  2026-02-04  W(A)     68-56   +12
+Xavier Musketeers          2026-03-04  W(A)     77-68    +9  ||  2026-02-09  W(H)     87-82    +5
+Marquette Golden Eagles    2026-01-31  W(H)     69-64    +5  ||  2026-02-19  W(A)     76-70    +6
+Butler Bulldogs            2026-02-15  W(A)     63-56    +7  ||  2026-01-29  W(H)     92-70   +22
+Creighton Bluejays         2026-02-07  L(A)     68-69    -1  ||  2026-02-21  W(H)     81-52   +29
+----------------------------------------------------------------------------------------------------
+Avg margin — Seton Hall Pirates: +0.3  |  St. John's Red Storm: +9.7
+Edge: St. John's Red Storm outperformed Seton Hall Pirates vs shared opponents by 9.4 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: St. John's (NY) (SRS gap: 8.5 pts)
+  • Offensive efficiency edge: St. John's (NY) (ORtg gap: 8.4 pts/100)
+  • Pace mismatch: St. John's (NY) wants to run, Seton Hall prefers slower pace (gap: 5.0 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Seton Hall adj_o=106.1 adj_d=N/A | St. John's (NY) adj_o=114.5 adj_d=N/A → raw margin=-4.2
+  Home court advantage: Seton Hall Pirates -3.5 pts
+  Shared-opponent adjustment: Seton Hall Pirates avg +0.3 vs St. John's Red Storm avg +9.7 → -1.9 pts
+  Projected total: 144.6
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Seton Hall Pirates — verify manually
+  [!] Injury data unreliable for St. John's Red Storm — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Seton Hall Pirates by 9.6
+
+SUMMARY
+----------------------------------------
+  Seton Hall Pirates is 6-4 and stable over the last 10 games; St. John's Red Storm is 9-1 and inconsistent.
+  Across 9 common opponents, the model found an edge of St. John's Red Storm outperformed Seton Hall Pirates vs shared opponents by 9.4 pts avg.
+  Lean: Model favors Seton Hall Pirates by 9.6 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  MIAMI (OH) REDHAWKS @ OHIO BOBCATS
+  2026-03-07  |  Convocation Center (OH)
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Ohio Bobcats N/A / Miami (OH) RedHawks N/A
+  Model spread  : Ohio Bobcats +0.3
+  Model total   : 159.8
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Ohio Bobcats [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Miami (OH) RedHawks [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Ohio Bobcats: 4-6 over last 10 games
+    Avg score: 75-78  (margin: -3.0)
+    Home: 2-2  Away: 2-4  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Massachusett 82-94 | L(H) vs Toledo Rocke 67-79 | W(A) vs Northern Ill 74-66 | W(H) vs Ball State C 69-57 | L(A) vs Miami (OH) R 74-90
+
+  Miami (OH) RedHawks: 10-0 over last 10 games
+    Avg score: 82-72  (margin: +9.7)
+    Home: 5-0  Away: 5-0  Neutral: 0-0
+    Trend: Stable  |  Quality wins (vs ranked): 10  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Toledo Rocke 74-72 | W(A) vs Western Mich 69-67 | W(A) vs Eastern Mich 74-64 | W(H) vs Bowling Gree 91-77 | W(A) vs Massachusett 86-77
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (14 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Ohio Bobcats                        Miami (OH) R
+----------------------------------------------------------------------------------------------------
+Akron Zips                 2026-01-24  L(H)     65-86   -21  ||  2026-01-03  W(H)     76-73    +3
+Ball State Cardinals       2026-02-18  W(H)     69-57   +12  ||  2025-12-20  W(A)     86-77    +9
+Marshall Thundering Herd   2025-12-06  W(H)     88-81    +7  ||  2026-02-07  W(A)     90-74   +16
+Old Dominion Monarchs      2026-02-08  L(A)     72-78    -6  ||  2025-11-04  W(H)     87-72   +15
+Eastern Michigan Eagles    2026-01-03  W(A)     68-67    +1  ||  2026-02-24  W(A)     74-64   +10
+Maine Black Bears          2025-12-04  W(H)     79-57   +22  ||  2025-12-06  W(H)     93-61   +32
+Massachusetts Minutemen    2026-03-04  L(A)     82-94   -12  ||  2026-02-18  W(A)     86-77    +9
+Western Michigan Broncos   2026-02-04  W(H)     91-71   +20  ||  2026-02-27  W(A)     69-67    +2
+Central Michigan Chippewas  2025-12-30  W(A)     80-64   +16  ||  2026-01-14  W(H)    100-61   +39
+Kent State Golden Flashes  2026-01-28  L(A)     57-72   -15  ||  2026-01-21  W(A)   107-101    +6
+Northern Illinois Huskies  2026-02-21  W(A)     74-66    +8  ||  2026-01-31  W(H)     85-61   +24
+Buffalo Bulls              2026-01-31  W(A)     95-83   +12  ||  2026-02-03  W(A)     73-71    +2
+Bowling Green Falcons      2025-12-20  L(H)     58-68   -10  ||  2026-02-21  W(H)     91-77   +14
+Toledo Rockets             2026-02-28  L(H)     67-79   -12  ||  2026-03-04  W(H)     74-72    +2
+----------------------------------------------------------------------------------------------------
+Avg margin — Ohio Bobcats: +1.6  |  Miami (OH) RedHawks: +13.1
+Edge: Miami (OH) RedHawks outperformed Ohio Bobcats vs shared opponents by 11.5 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Ohio State (SRS gap: 12.3 pts)
+  • Offensive efficiency edge: Miami (OH) (ORtg gap: 5.2 pts/100)
+  • Pace mismatch: Miami (OH) wants to run, Ohio State prefers slower pace (gap: 5.3 poss/40)
+  • Miami (OH) is three-heavy (45% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Ohio State adj_o=118.5 adj_d=N/A | Miami (OH) adj_o=123.7 adj_d=N/A → raw margin=+6.1
+  Home court advantage: Ohio Bobcats -3.5 pts
+  Shared-opponent adjustment: Ohio Bobcats avg +1.6 vs Miami (OH) RedHawks avg +13.1 → -2.3 pts
+  Projected total: 159.8
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Ohio Bobcats — verify manually
+  [!] Injury data unreliable for Miami (OH) RedHawks — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  Ohio Bobcats is 4-6 and inconsistent over the last 10 games; Miami (OH) RedHawks is 10-0 and stable.
+  Across 14 common opponents, the model found an edge of Miami (OH) RedHawks outperformed Ohio Bobcats vs shared opponents by 11.5 pts avg.
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  PORTLAND PILOTS @ WASHINGTON STATE COUGARS [NEUTRAL]
+  2026-03-07  |  Orleans Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Washington State Cougars N/A / Portland Pilots N/A
+  Model spread  : Home +3.4
+  Model total   : 143.0
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Washington State Cougars [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Portland Pilots [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Washington State Cougars: 4-6 over last 10 games
+    Avg score: 78-77  (margin: +0.5)
+    Home: 4-2  Away: 0-4  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Pepperdine W 79-88 | L(A) vs Loyola Marym 66-67 | L(H) vs Saint Mary's 67-83 | W(H) vs Pacific Tige 87-70 | L(A) vs Gonzaga Bull 53-83
+
+  Portland Pilots: 4-6 over last 10 games
+    Avg score: 68-78  (margin: -9.7)
+    Home: 3-1  Away: 0-5  Neutral: 1-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 4  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Pepperdine W 77-68 | W(H) vs San Diego To 87-74 | L(A) vs Gonzaga Bull 48-89 | L(A) vs Seattle U Re 59-71 | L(H) vs Pepperdine W 87-95
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (11 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Washington S                        Portland Pil
+----------------------------------------------------------------------------------------------------
+Gonzaga Bulldogs           2026-02-11  L(A)     53-83   -30  ||  2026-02-26  L(A)     48-89   -41
+Saint Mary's Gaels         2026-02-22  L(H)     67-83   -16  ||  2026-01-25  L(H)     69-75    -6
+Seattle U Redhawks         2026-01-29  W(H)     70-58   +12  ||  2026-02-22  L(A)     59-71   -12
+San Diego Toreros          2026-01-22  L(A)     92-96    -4  ||  2026-02-28  W(H)     87-74   +13
+Pepperdine Waves           2026-03-01  L(A)     79-88    -9  ||  2026-03-06  W(N)     77-68    +9
+Oregon State Beavers       2026-02-05  L(A)     64-74   -10  ||  2026-01-11  W(H)     82-76    +6
+Santa Clara Broncos        2026-02-07  L(H)     92-96    -4  ||  2025-12-31  L(H)     85-92    -7
+Pacific Tigers             2026-02-19  W(H)     87-70   +17  ||  2026-01-29  L(A)     51-74   -23
+San Francisco Dons         2026-01-19  L(A)     80-85    -5  ||  2026-01-05  L(A)     68-73    -5
+St. Thomas-Minnesota Tommies  2025-11-11  W(H)     81-71   +10  ||  2025-11-23  L(H)     66-76   -10
+Loyola Marymount Lions     2026-02-26  L(A)     66-67    -1  ||  2026-01-18  W(A)     71-58   +13
+----------------------------------------------------------------------------------------------------
+Avg margin — Washington State Cougars: -3.6  |  Portland Pilots: -5.7
+Edge: Washington State Cougars outperformed Portland Pilots vs shared opponents by +2.1 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Washington State (SRS gap: 6.0 pts)
+  • Offensive efficiency edge: Washington State (ORtg gap: 5.4 pts/100)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Washington State adj_o=110.4 adj_d=N/A | Portland adj_o=105.0 adj_d=N/A → raw margin=+3.0
+  Neutral site: no home court adjustment
+  Projected total: 143.0
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Washington State Cougars — verify manually
+  [!] Injury data unreliable for Portland Pilots — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors Portland Pilots by 3.4
+
+SUMMARY
+----------------------------------------
+  Washington State Cougars is 4-6 and inconsistent over the last 10 games; Portland Pilots is 4-6 and inconsistent.
+  Across 11 common opponents, the model found an edge of Washington State Cougars outperformed Portland Pilots vs shared opponents by +2.1 pts avg.
+  Lean: Model favors Portland Pilots by 3.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  NORTHERN IOWA PANTHERS @ ILLINOIS STATE REDBIRDS [NEUTRAL]
+  2026-03-07  |  Enterprise Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Illinois State Redbirds N/A / Northern Iowa Panthers N/A
+  Model spread  : Home -0.4
+  Model total   : 136.9
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Illinois State Redbirds [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Northern Iowa Panthers [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Illinois State Redbirds: 6-4 over last 10 games
+    Avg score: 72-71  (margin: +1.0)
+    Home: 4-1  Away: 2-3  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Belmont Brui 81-74 | W(A) vs Northern Iow 71-69 | L(A) vs Bradley Brav 60-74 | W(H) vs Murray State 78-61 | L(A) vs UIC Flames 56-83
+
+  Northern Iowa Panthers: 7-3 over last 10 games
+    Avg score: 74-62  (margin: +12.4)
+    Home: 3-2  Away: 3-1  Neutral: 1-0
+    Trend: Declining  |  Quality wins (vs ranked): 7  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Evansville P 68-59 | W(A) vs Drake Bulldo 75-53 | L(H) vs Illinois Sta 69-71 | L(H) vs Southern Ill 57-59 | W(A) vs Indiana Stat 81-60
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Illinois Sta                        Northern Iow
+----------------------------------------------------------------------------------------------------
+UIC Flames                 2026-02-15  L(A)     56-83   -27  ||  2026-01-14  L(H)     61-69    -8
+Evansville Purple Aces     2026-02-10  L(A)     80-88    -8  ||  2026-03-06  W(N)     68-59    +9
+Murray State Racers        2026-02-19  W(H)     78-61   +17  ||  2026-02-10  W(A)     89-60   +29
+Belmont Bruins             2026-03-01  W(H)     81-74    +7  ||  2026-02-13  L(A)     86-91    -5
+Indiana State Sycamores    2026-01-15  L(A)     89-94    -5  ||  2026-02-19  W(A)     81-60   +21
+Drake Bulldogs             2026-02-07  W(H)     86-76   +10  ||  2026-03-01  W(A)     75-53   +22
+Valparaiso Beacons         2026-02-13  W(H)     86-64   +22  ||  2026-01-17  L(A)     44-54   -10
+Furman Paladins            2025-11-28  W(N)     72-65    +7  ||  2025-11-15  W(H)     70-54   +16
+Southern Illinois Salukis  2026-02-04  L(H)     50-54    -4  ||  2026-02-21  L(H)     57-59    -2
+Bradley Braves             2026-02-22  L(A)     60-74   -14  ||  2026-02-07  W(H)     61-49   +12
+----------------------------------------------------------------------------------------------------
+Avg margin — Illinois State Redbirds: +0.5  |  Northern Iowa Panthers: +8.4
+Edge: Northern Iowa Panthers outperformed Illinois State Redbirds vs shared opponents by 7.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Pace mismatch: Illinois State wants to run, Northern Iowa prefers slower pace (gap: 3.8 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Illinois State adj_o=111.8 adj_d=N/A | Northern Iowa adj_o=107.6 adj_d=N/A → raw margin=-0.3
+  Neutral site: no home court adjustment
+  Trend adjustment (Northern Iowa Panthers): declining → -1.5 pts
+  Shared-opponent adjustment: Illinois State Redbirds avg +0.5 vs Northern Iowa Panthers avg +8.4 → -1.6 pts
+  Projected total: 136.9
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Illinois State Redbirds — verify manually
+  [!] Injury data unreliable for Northern Iowa Panthers — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  Illinois State Redbirds is 6-4 and inconsistent over the last 10 games; Northern Iowa Panthers is 7-3 and declining.
+  Across 10 common opponents, the model found an edge of Northern Iowa Panthers outperformed Illinois State Redbirds vs shared opponents by 7.9 pts avg.
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  UNLV REBELS @ SAN DIEGO STATE AZTECS
+  2026-03-07  |  Viejas Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : San Diego State Aztecs N/A / UNLV Rebels N/A
+  Model spread  : Home +1.0
+  Model total   : 148.6
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  San Diego State Aztecs [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  UNLV Rebels [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  San Diego State Aztecs: 5-5 over last 10 games
+    Avg score: 75-69  (margin: +5.9)
+    Home: 4-1  Away: 1-4  Neutral: 0-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: L(A) vs Boise State  77-86 | L(A) vs New Mexico L 76-81 | W(H) vs Utah State A 89-72 | L(A) vs Colorado Sta 74-83 | L(H) vs Grand Canyon 63-73
+
+  UNLV Rebels: 6-4 over last 10 games
+    Avg score: 84-81  (margin: +3.3)
+    Home: 4-1  Away: 2-3  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 6  |  Pct vs ranked: 100%
+    Last 5: W(H) vs Utah State A 92-65 | W(H) vs Nevada Wolf  85-83 | L(A) vs Grand Canyon 67-80 | W(A) vs Air Force Fa 91-66 | L(H) vs Colorado Sta 86-91
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (10 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          San Diego St                         UNLV Rebels
+----------------------------------------------------------------------------------------------------
+Air Force Falcons          2026-02-08  W(A)     88-54   +34  ||  2026-02-21  W(A)     91-66   +25
+Grand Canyon Lopes         2026-02-18  L(H)     63-73   -10  ||  2026-02-26  L(A)     67-80   -13
+Wyoming Cowboys            2026-02-04  W(H)     72-63    +9  ||  2026-01-07  L(A)     66-98   -32
+Boise State Broncos        2026-03-04  L(A)     77-86    -9  ||  2026-02-14  W(A)     86-83    +3
+Nevada Wolf Pack           2026-02-15  W(H)     71-57   +14  ||  2026-03-01  W(H)     85-83    +2
+Utah State Aggies          2026-02-26  W(H)     89-72   +17  ||  2026-03-04  W(H)     92-65   +27
+Colorado State Rams        2026-02-21  L(A)     74-83    -9  ||  2026-02-19  L(H)     86-91    -5
+Fresno State Bulldogs      2026-01-11  W(H)     71-52   +19  ||  2026-02-04  L(A)     96-98    -2
+San José State Spartans    2025-12-31  W(A)     81-68   +13  ||  2026-02-11  W(H)     82-75    +7
+New Mexico Lobos           2026-02-28  L(A)     76-81    -5  ||  2026-01-28  L(H)     61-89   -28
+----------------------------------------------------------------------------------------------------
+Avg margin — San Diego State Aztecs: +7.3  |  UNLV Rebels: -1.6
+Edge: San Diego State Aztecs outperformed UNLV Rebels vs shared opponents by +8.9 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: San Diego State (SRS gap: 8.4 pts)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: San Diego State adj_o=111.3 adj_d=N/A | Nevada-Las Vegas adj_o=111.7 adj_d=N/A → raw margin=+4.2
+  Home court advantage: San Diego State Aztecs -3.5 pts
+  Trend adjustment (UNLV Rebels): improving → +1.5 pts
+  Shared-opponent adjustment: San Diego State Aztecs avg +7.3 vs UNLV Rebels avg -1.6 → +1.8 pts
+  Projected total: 148.6
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for San Diego State Aztecs — verify manually
+  [!] Injury data unreliable for UNLV Rebels — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  San Diego State Aztecs is 5-5 and inconsistent over the last 10 games; UNLV Rebels is 6-4 and improving.
+  Across 10 common opponents, the model found an edge of San Diego State Aztecs outperformed UNLV Rebels vs shared opponents by +8.9 pts avg.
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  SOUTHEAST MISSOURI STATE REDHAWKS @ MOREHEAD STATE EAGLES [NEUTRAL]
+  2026-03-07  |  Ford Center
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Morehead State Eagles N/A / Southeast Missouri State Redhawks N/A
+  Model spread  : Home -0.5
+  Model total   : 142.6
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Morehead State Eagles [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  Southeast Missouri State Redhawks [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Morehead State Eagles: 8-2 over last 10 games
+    Avg score: 74-70  (margin: +4.2)
+    Home: 4-1  Away: 4-1  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 8  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Little Rock  76-70 | W(H) vs Southern Ind 64-63 | W(A) vs Western Illi 81-59 | W(A) vs Eastern Illi 73-70 | W(H) vs Tennessee St 94-86
+
+  Southeast Missouri State Redhawks: 8-2 over last 10 games
+    Avg score: 73-66  (margin: +6.7)
+    Home: 3-1  Away: 4-1  Neutral: 1-0
+    Trend: Inconsistent  |  Quality wins (vs ranked): 8  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Lindenwood L 68-66 | W(H) vs Tennessee Te 89-73 | L(H) vs Tennessee St 71-79 | W(A) vs Little Rock  70-65 | W(A) vs UT Martin Sk 56-53
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (9 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Morehead Sta                        Southeast Mi
+----------------------------------------------------------------------------------------------------
+Tennessee Tech Golden Eagles  2026-02-13  W(H)     73-66    +7  ||  2026-02-28  W(H)     89-73   +16
+Western Illinois Leathernecks  2026-02-21  W(A)     81-59   +22  ||  2026-01-30  W(A)     78-74    +4
+Eastern Illinois Panthers  2026-02-20  W(A)     73-70    +3  ||  2026-01-31  W(A)     77-59   +18
+Little Rock Trojans        2026-02-27  W(A)     76-70    +6  ||  2026-02-21  W(A)     70-65    +5
+UT Martin Skyhawks         2026-02-07  W(A)     61-55    +6  ||  2026-02-18  W(A)     56-53    +3
+Lindenwood Lions           2026-01-31  L(H)     78-79    -1  ||  2026-03-06  W(N)     68-66    +2
+SIU Edwardsville Cougars   2026-01-30  W(H)     67-65    +2  ||  2026-02-13  L(A)     56-74   -18
+Tennessee State Tigers     2026-02-14  W(H)     94-86    +8  ||  2026-02-27  L(H)     71-79    -8
+Southern Indiana Screaming Eagles  2026-02-25  W(H)     64-63    +1  ||  2026-02-07  W(H)     90-65   +25
+----------------------------------------------------------------------------------------------------
+Avg margin — Morehead State Eagles: +6.0  |  Southeast Missouri State Redhawks: +5.2
+Edge: Roughly even vs shared opponents (margin diff: +0.8)
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Offensive efficiency edge: Morehead State (ORtg gap: 5.8 pts/100)
+  • Pace mismatch: Southeast Missouri State wants to run, Morehead State prefers slower pace (gap: 3.2 poss/40)
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Morehead State adj_o=111.5 adj_d=N/A | Southeast Missouri State adj_o=105.7 adj_d=N/A → raw margin=-2.1
+  Neutral site: no home court adjustment
+  Trend adjustment (Morehead State Eagles): improving → +1.5 pts
+  Projected total: 142.6
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Morehead State Eagles — verify manually
+  [!] Injury data unreliable for Southeast Missouri State Redhawks — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Pick'em — model sees a near-even game
+
+SUMMARY
+----------------------------------------
+  Morehead State Eagles is 8-2 and improving over the last 10 games; Southeast Missouri State Redhawks is 8-2 and inconsistent.
+  Across 9 common opponents, the model found an edge of Roughly even vs shared opponents (margin diff: +0.8).
+  Lean: Pick'em — model sees a near-even game (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+========================================================================
+  SAN DIEGO TOREROS @ SEATTLE U REDHAWKS [NEUTRAL]
+  2026-03-07  |  Orleans Arena
+========================================================================
+
+ODDS & PROJECTION
+----------------------------------------
+  Market spread : N/A
+  Market total  : N/A
+  Moneyline     : Seattle U Redhawks N/A / San Diego Toreros N/A
+  Model spread  : Home +7.4
+  Model total   : 139.3
+  Line movement : only one snapshot available (run bot daily to track)
+
+INJURY / ROSTER STATUS
+----------------------------------------
+  Seattle U Redhawks [UNKNOWN]:
+    No reliable injury data available from ESPN.
+  San Diego Toreros [UNKNOWN]:
+    No reliable injury data available from ESPN.
+
+RECENT FORM (LAST 10 GAMES)
+----------------------------------------
+  Seattle U Redhawks: 5-5 over last 10 games
+    Avg score: 68-67  (margin: +0.7)
+    Home: 3-1  Away: 2-4  Neutral: 0-0
+    Trend: Improving  |  Quality wins (vs ranked): 5  |  Pct vs ranked: 100%
+    Last 5: W(A) vs Loyola Marym 71-66 | W(A) vs Pepperdine W 87-80 | W(H) vs Portland Pil 71-59 | L(H) vs Saint Mary's 70-72 | W(H) vs Oregon State 60-50
+
+  San Diego Toreros: 3-7 over last 10 games
+    Avg score: 73-80  (margin: -7.6)
+    Home: 1-3  Away: 1-4  Neutral: 1-0
+    Trend: Stable  |  Quality wins (vs ranked): 3  |  Pct vs ranked: 100%
+    Last 5: W(N) vs Loyola Marym 66-62 | L(A) vs Portland Pil 74-87 | L(A) vs Oregon State 82-92 | L(H) vs Loyola Marym 65-77 | L(H) vs San Francisc 79-92
+
+SHARED-OPPONENT COMPARISON
+----------------------------------------
+Shared-opponent comparison (13 common game(s)):
+Opponent                            Date  Result   Margin  ||            Date  Result   Margin
+                          Seattle U Re                        San Diego To
+----------------------------------------------------------------------------------------------------
+Washington State Cougars   2026-01-29  L(A)     58-70   -12  ||  2026-01-22  W(H)     96-92    +4
+Gonzaga Bulldogs           2026-01-18  L(H)     50-71   -21  ||  2025-12-31  L(H)     93-99    -6
+Saint Mary's Gaels         2026-02-19  L(H)     70-72    -2  ||  2026-02-05  L(A)     60-87   -27
+UC San Diego Tritons       2026-01-16  W(H)     75-64   +11  ||  2025-12-20  W(A)     82-80    +2
+Idaho State Bengals        2025-11-16  W(H)     83-74    +9  ||  2025-11-08  L(H)     68-71    -3
+Santa Clara Broncos        2026-02-12  L(A)     72-84   -12  ||  2026-01-25  L(H)     73-85   -12
+Pepperdine Waves           2026-02-26  W(A)     87-80    +7  ||  2026-01-29  W(A)     92-88    +4
+Oregon State Beavers       2026-02-16  W(H)     60-50   +10  ||  2026-02-26  L(A)     82-92   -10
+Portland Pilots            2026-02-22  W(H)     71-59   +12  ||  2026-02-28  L(A)     74-87   -13
+Pacific Tigers             2026-01-25  L(A)     54-56    -2  ||  2026-01-11  L(A)     70-77    -7
+San Francisco Dons         2025-12-29  L(H)     59-67    -8  ||  2026-02-15  L(H)     79-92   -13
+Washington Huskies         2025-12-20  W(H)     70-66    +4  ||  2025-12-23  L(A)     56-86   -30
+Loyola Marymount Lions     2026-03-01  W(A)     71-66    +5  ||  2026-03-06  W(N)     66-62    +4
+----------------------------------------------------------------------------------------------------
+Avg margin — Seattle U Redhawks: +0.1  |  San Diego Toreros: -8.2
+Edge: Seattle U Redhawks outperformed San Diego Toreros vs shared opponents by +8.3 pts avg
+
+MATCHUP EDGES (EFFICIENCY / FOUR FACTORS)
+----------------------------------------
+  • Overall quality edge: Seattle (SRS gap: 8.5 pts)
+  • San Diego is three-heavy (43% of shots) — high variance, weather-dependent
+
+PROJECTION FACTOR LOG
+----------------------------------------
+  Efficiency margin: Seattle adj_o=104.4 adj_d=N/A | San Diego adj_o=106.6 adj_d=N/A → raw margin=+4.3
+  Neutral site: no home court adjustment
+  Trend adjustment (Seattle U Redhawks): improving → +1.5 pts
+  Shared-opponent adjustment: Seattle U Redhawks avg +0.1 vs San Diego Toreros avg -8.2 → +1.7 pts
+  Projected total: 139.3
+
+DATA GAPS (verify before acting)
+----------------------------------------
+  [!] Injury data unreliable for Seattle U Redhawks — verify manually
+  [!] Injury data unreliable for San Diego Toreros — verify manually
+
+CONFIDENCE & LEAN
+----------------------------------------
+  Confidence    : 65/100 — MODERATE — Good data, some gaps
+  Lean          : Model favors San Diego Toreros by 7.4
+
+SUMMARY
+----------------------------------------
+  Seattle U Redhawks is 5-5 and improving over the last 10 games; San Diego Toreros is 3-7 and stable.
+  Across 13 common opponents, the model found an edge of Seattle U Redhawks outperformed San Diego Toreros vs shared opponents by +8.3 pts avg.
+  Lean: Model favors San Diego Toreros by 7.4 (confidence: 65/100).
+  This is a research summary only. Verify all injury data independently before acting.
+
+========================================================================
+
+
+[Skipping full report for Stetson Hatters @ Austin Peay Governors — confidence 35/100 below threshold]
+
+[Skipping full report for Omaha Mavericks @ South Dakota Coyotes — confidence 35/100 below threshold]
+
+[Skipping full report for Buffalo Bulls @ Toledo Rockets — confidence 35/100 below threshold]
+
+[Skipping full report for VMI Keydets @ UNC Greensboro Spartans — confidence 35/100 below threshold]
+
+[Skipping full report for West Georgia Wolves @ Queens University Royals — confidence 35/100 below threshold]
+
+[Skipping full report for UT Martin Skyhawks @ Tennessee State Tigers — confidence 35/100 below threshold]
+
+[Skipping full report for Denver Pioneers @ North Dakota Fighting Hawks — confidence 35/100 below threshold]
